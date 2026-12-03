@@ -11,4 +11,4 @@ Use connections for the user's own accounts (inbox, CRM, personal posts). For pu
 
 Use `integration get-token` only when an access token is actually needed, and never expose it in replies. For automation script bindings and Slack token selection, see [External Integrations](automation-guide.md#external-integrations) and the Slack reference (`teable get-doc --topic integration.slack`).
 
-Tool discovery is not event discovery: do not substitute a search tool slug for a connector-event type in a routine or automation.
+Tool discovery is not event discovery: do not substitute a search tool slug for a connector-event type in a routine or automation. For scripted event workflows, read `teable get-doc --topic connector.event` and follow the [automation guide](automation-guide.md#trigger-selection).

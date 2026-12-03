@@ -36,7 +36,7 @@ Use automations for event-driven work and deterministic trigger/action workflows
 | Email received via connected mailbox | `emailReceived` | `--email-received-config`; bind the password as `{ "alias": "..." }`, never plaintext |
 | Connected app emits an event | `connectorEvent` | `--connector-event-config`; discover the toolkit/event type, then bind the user's connection alias |
 
-For `connectorEvent`, follow the trigger reference's credential flow: create the trigger without an account, request the connection for the returned workflow ID, then update the trigger with the returned alias. Testing waits for the next real event when no sample exists, and activation creates the subscription. A `disconnected` event source requires reconnecting or rebinding an account.
+For `connectorEvent`, first read `teable get-doc --topic connector.event` ([local reference](../api-reference/connector.event.md)) for event discovery and the credential flow: create the trigger without an account, request the connection for the returned workflow ID, then update the trigger with the returned alias. Testing waits for the next real event when no sample exists, and activation creates the subscription. A `disconnected` event source requires reconnecting or rebinding an account.
 
 **Schedule timing types** (for `scheduledTime` trigger):
 

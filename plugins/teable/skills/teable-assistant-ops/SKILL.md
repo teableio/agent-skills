@@ -58,6 +58,8 @@ A **Project** (项目 in Chinese) is called `base` in the API, with IDs starting
 | Personal Env | Manage personal environment variables | `env list/set/update/delete` | [env-guide.md](guides/env-guide.md) |
 | Skills | Import/manage agent skills across scopes | `skill list/import-github/import-file/update` | [skill-management-guide.md](guides/skill-management-guide.md) |
 | Email | Send an email directly (one-off) | `send-email` | [cli-reference.md § Sending Email](guides/cli-reference.md#sending-email) |
+| Space Usage | Plan entitlements, space-wide quotas and remaining credits | `usage` | [usage-guide.md](guides/usage-guide.md) |
+| Feedback | Send a bug report, feature request or usage question | `feedback` | [feedback-guide.md](guides/feedback-guide.md) |
 | Visualization | One-time static charts from queried data | HTML code block (no CLI) | [cli-reference.md § Visualization](guides/cli-reference.md#one-time-data-visualization) |
 | Nodes | Organize tables/folders in the project hierarchy | `get-node-tree`, `folder *` | [cli-reference.md § Node & Folder](guides/cli-reference.md#node--folder-management) |
 | Integrations | Discover connected-account tools and authorize accounts | `integration search/list/connect/get-token` | [integration-guide.md](guides/integration-guide.md) |
@@ -164,6 +166,7 @@ Files in `api-reference/`, named `{category}.{subtopic}.md` — read when you ne
 **Views**: `view.filter.md`, `view.sort.md`, `view.group.md`, `view.column.md`, `view.statistic.md`
 **Records**: `record.bulk-update.md` (condition vs fixed-ID writes, counts and permission safeguards), `record.value-format.md`
 **Automations** (fetched live, `@teable/cli` 0.6.55 or later): script runtime and REST APIs `teable get-doc --topic automation.api`; triggers `teable get-doc --topic automation.trigger`; email sending `teable get-doc --topic automation.send-email`
+**Connected-app events**: [connector.event.md](api-reference/connector.event.md) or `teable get-doc --topic connector.event` — event discovery, connection binding and subscription lifecycle
 **Integrations**: Slack: `teable get-doc --topic integration.slack`
 **Scraping**: `scrape.guide.md` (endpoint discovery; do not use legacy dataset payloads)
 **Reference**: `reference.url.md` (parse/build Teable resource URLs; published-app URL caveats)
