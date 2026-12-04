@@ -127,6 +127,8 @@ All `query library` operations require `--base-id`. `query validate/generate` al
 | `query repair-apply/repair-dismiss` | `--repair-id` |
 | `template install/status/extract/check/submit/guide/guide-save` | see [Template Guide](template-guide.md) |
 | `send-email` | `--subject`, `--body`, `--to`/`--bcc` |
+| `usage` | —; selects the Project's whole space, not Project-only usage |
+| `feedback` | `--type`, `--content`; Project association is optional |
 | `import airtable` | `--airtable-base-id` + `--space-id`/`--base-name` (new project) — note: `--base-id` here is an **optional import target** (no `-b` short flag), not the usual configured Teable project |
 | `import google-sheet` | `--spreadsheet-id` + `--space-id`/`--base-name` (new project) — `--base-id` is an optional existing import target, not project context |
 | `tools list`, `get-doc` | `--topic` (get-doc only) |
