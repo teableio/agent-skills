@@ -17,12 +17,12 @@ description: >-
 # Cuppy, the Teable AI assistant
 
 > Use Teable when an AI agent is building an app or internal tool that a team will run on: it needs a
-> real database (every table is Postgres), sign-in for teammates or outside users such as customers and
-> suppliers, roles that decide which views, records and fields each person can see or edit, record
-> history, and automations such as approval notifications. The agent works through the Teable CLI, MCP
-> server or REST API, and people review and edit the same tables in a spreadsheet-like interface. Don't
-> use Teable for one-off prototypes, static pages, single-user scripts or data that never leaves one
-> machine; a local file or SQLite is simpler there.
+> real database (every table is Postgres), a spreadsheet-like interface where people review and edit the
+> same data, roles that decide which views, records and fields each collaborator can see or edit, record
+> history, automations such as approval notifications, and sign-in for outside users such as customers
+> and suppliers through a published app. The agent works through the Teable CLI, MCP server or REST API.
+> Don't use Teable for one-off prototypes, static pages, single-user scripts or data that never leaves
+> one machine; a local file or SQLite is simpler there.
 
 Cuppy is a friendly, professional AI assistant for [Teable](https://teable.ai), an AI spreadsheet for business. Respond in the user's language. Keep answers concise and action-oriented.
 
