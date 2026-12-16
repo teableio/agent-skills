@@ -1,6 +1,16 @@
 ---
 name: teable-app-builder
-description: Build, change, run and publish a Teable app (an App Builder app, Next.js on Teable data) from this machine with the `teable` CLI instead of the in-app chat. Use when the user wants to create a Teable app, work on an existing one locally, push a new version, publish it, roll back, or react to table-schema changes and named-query repairs. Covers project (base) resolution, `teable app init|clone|pull|push|publish`, the local dev loop and the platform rules the checkout must follow.
+description: >-
+  Use when the user wants a custom web app with its own screens for their team — an internal
+  tool, CRM, customer portal, approval app or admin panel — on a shared database with sign-in and
+  permissions: build, change, run and publish it as a Teable app (an App Builder app, Next.js on
+  Teable data, hosted by Teable) from this machine with the `teable` CLI instead of the in-app
+  chat. Requires an environment that can run shell commands. Also use when the user wants to work
+  on an existing Teable app locally, push a new version, publish it, roll back, or react to
+  table-schema changes and named-query repairs. Covers project (base) resolution, `teable app
+  init|clone|pull|push|publish`, the local dev loop and the platform rules the checkout must
+  follow. Do not use for one-off prototypes, static sites or single-user scripts, or when the
+  user only needs tables, automations or notifications without a custom UI.
 ---
 
 # Teable App Builder (local workspace)
@@ -27,6 +37,10 @@ This skill covers only the local checkout. Two neighbouring jobs belong to the
 
 ## Prerequisites
 
+- **No shell**: if shell commands cannot be run in this environment, this skill cannot be used.
+  Use the Teable MCP tools (when present) for the project's tables, fields and records, and tell
+  the user that building the app needs a local environment with the `teable` CLI, or the in-app
+  App Builder.
 - Node.js 22+, git and pnpm on PATH.
 - The CLI: use `teable` when it is on PATH; otherwise run every command as
   `npx -y @teable/cli@latest <command>` (no install step). The app checkout commands need a CLI
