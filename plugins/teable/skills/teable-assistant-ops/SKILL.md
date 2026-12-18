@@ -37,6 +37,7 @@ A **Project** (项目 in Chinese) is called `base` in the API, with IDs starting
 |--------|---------------|----------------|---------------|
 | Data Query | Read records, counts/statistics, analytics, named-query diagnostics and repairs | `record get/count/stats`, `sql-query`, `query *` | [data-query-guide.md](guides/data-query-guide.md), [CLI reference](guides/cli-reference.md#data-queries) |
 | Saved Queries | Discover shared metrics, run fixed revisions, save privately and share Project queries | `query library *` | [query-library-guide.md](guides/query-library-guide.md) |
+| Effect Domain | Reconcile declarative models, business stories, schema and typed code | `domain *` | [domain-guide.md](guides/domain-guide.md) |
 | Local Database | Clone/edit data, merge conflicts, compare history and preview remote rollback | `db *`, supported commands with `--local` | [db-guide.md](guides/db-guide.md) |
 | Data PR Promotion | Validate Builder working copies, export selected row changes and reconcile applied receipts | `db diff`, `db pull` with promotion options | [data-promotion-guide.md](guides/data-promotion-guide.md) |
 | Tables | Create/modify table structure | `table create/update/delete` | [cli-reference.md § Field Type Aliases](guides/cli-reference.md#field-type-aliases) |
@@ -50,7 +51,8 @@ A **Project** (项目 in Chinese) is called `base` in the API, with IDs starting
 | Automation | Event-driven workflows (trigger + script) | `automation *` | [automation-guide.md](guides/automation-guide.md) |
 | Routines | Headless agent tasks triggered by schedules or connected-app events | `routine *` | [routine-guide.md](guides/routine-guide.md) |
 | App Builder | Live dashboards, custom web UIs | `app create/update/list/get-code`, `app publish/status/unpublish`, `app login-config / ai-enable` | [app-builder-guide.md](guides/app-builder-guide.md) |
-| Local Apps | Edit app code externally, refresh schema, test login, sync and restore versions | `app init/clone/pull/push/schema/signin/versions/rollback` | [app-development-guide.md](guides/app-development-guide.md); the `teable-app-builder` skill, when installed, has the full local workflow |
+| App Payments | Preview Stripe payments and explicitly enable real payments | `app stripe-setup/stripe-status/stripe-publish-live` | [stripe-guide.md](guides/stripe-guide.md) |
+| Local Apps | Edit app code externally, sync/restore versions and manage repository capacity | `app init/clone/pull/push/schema/signin/versions/rollback/version-usage/prune-versions` | [app-development-guide.md](guides/app-development-guide.md); the `teable-app-builder` skill, when installed, has the full local workflow |
 | Templates | Reuse workflows, prepare safe template projects and review setup health | `template search/install/status/extract/check/submit/guide/guide-save` | [template-guide.md](guides/template-guide.md) |
 | Operation Previews | Assess supported write effects before execution | `operation capabilities/preview` | [operation-guide.md](guides/operation-guide.md) |
 | Authority | Per-table/row/field permissions for collaborators | `authority get/export/diff/apply`, `authority enable/disable`, `authority role-*` | [authority-guide.md](guides/authority-guide.md) |
@@ -119,6 +121,7 @@ For complete syntax, value formats, and all command options, read [cli-reference
 - **App secrets**: grant personal secrets or OAuth connections to the app; do not use personal env variables for resource credentials. See [secret-guide.md](guides/secret-guide.md).
 - **App AI**: when an app needs to call AI server-side → `app ai-enable` (injects the proxy env vars), then `app ai-docs` for usage + model keys. See [app-builder-guide.md § AI in apps](guides/app-builder-guide.md#ai-in-apps).
 - **App login**: to require end-user auth for a generated app → `app login-config`. See [app-builder-guide.md § App login](guides/app-builder-guide.md#app-login--authentication).
+- **App payments**: preview setup is not live charging; follow [Stripe payments](guides/stripe-guide.md) and enable real payments only on request.
 - **App publish**: apps run in preview until `app publish`; prefer `--wait` for a final result, otherwise poll `app status` if it returns `deploying`. See [app-builder-guide.md § Publishing](guides/app-builder-guide.md#publishing).
 - **Automation AI**: scripts call AI via `POST /api/automation/runtime/ai` (attachments + structured output) — read `get-doc --topic automation.ai` first. See [automation-guide.md § Script Rules](guides/automation-guide.md#script-rules).
 - **Headless agent work**: use a routine when a self-contained prompt should run on an RRULE or a connected-app event; validate and preview before activation. See [routine-guide.md](guides/routine-guide.md).
@@ -160,7 +163,7 @@ When a command fails: `teable config show` → `teable auth status` → verify I
 
 ## 6. API Reference Index
 
-Files in `api-reference/`, named `{category}.{subtopic}.md` — read when you need exact config formats:
+Files in `api-reference/`, named `{category}.{subtopic}.md` — read when you need exact config formats. For live docs, `get-doc` accepts a positional topic or `--topic`; static topics need no Project context, while project-scoped topics still need the intended Project.
 
 **Fields**: `field.simple.md` (type guide), `field.basic.md`, `field.select.md`, `field.link.md`, `field.lookup.md`, `field.rollup.md`, `field.formula.md`, `field.formatting.md`, `field.show-as.md`, `field.colors.md`
 **Views**: `view.filter.md`, `view.sort.md`, `view.group.md`, `view.column.md`, `view.statistic.md`

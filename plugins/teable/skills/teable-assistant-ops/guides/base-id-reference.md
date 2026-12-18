@@ -31,6 +31,8 @@ Use `teable link bseXXXX` to bind a working directory. Without an ID, `teable li
 
 `db clone` accepts a positional Project ID or `--base-id`; database sync operations select the clone with `--dir`. Remote revision comparisons (`db diff --from <revision> --to <revision>`) and `db rollback` can target a Project with `--base-id` or use workspace context via `--dir`. This is distinct from ordinary commands' `--local` targeting; see [Local Database Sync](db-guide.md).
 
+For Effect Domain, offline `domain check/story/generate` need no Project context. `domain plan/apply/sync/verify/introspect/pull/call` accept `--base-id`; apply/sync can create a Project in a selected space instead, and call can override the bindings' Project. Confirm the target rather than assuming every domain command uses ordinary context resolution; see [Effect Domain](domain-guide.md).
+
 All `query library` operations require `--base-id`. `query validate/generate` also accept it to resolve library references; do not confuse that Project context with inline execution's observability name. See [Saved Query Library](query-library-guide.md).
 
 ### CRUD
@@ -67,6 +69,8 @@ All `query library` operations require `--base-id`. `query validate/generate` al
 | `app pull/push/schema/signin` | local checkout |
 | `app publish/versions` | app ID or enclosing checkout |
 | `app rollback` | target version and app ID or enclosing checkout |
+| `app version-usage/prune-versions` | app ID or enclosing checkout; pruning needs a reviewed cutoff |
+| `app stripe-setup/stripe-status/stripe-publish-live` | intended app ID; see [Stripe payments](stripe-guide.md) |
 | `app login-config/ai-enable` | `--app-id` |
 | `app ai-docs` | — |
 
@@ -131,7 +135,8 @@ All `query library` operations require `--base-id`. `query validate/generate` al
 | `feedback` | `--type`, `--content`; Project association is optional |
 | `import airtable` | `--airtable-base-id` + `--space-id`/`--base-name` (new project) — note: `--base-id` here is an **optional import target** (no `-b` short flag), not the usual configured Teable project |
 | `import google-sheet` | `--spreadsheet-id` + `--space-id`/`--base-name` (new project) — `--base-id` is an optional existing import target, not project context |
-| `tools list`, `get-doc` | `--topic` (get-doc only) |
+| `tools list` | — |
+| `get-doc` | topic as positional argument or `--topic`; Project context only for project-scoped topics |
 
 ## Commands that do NOT need --base-id
 

@@ -29,6 +29,7 @@ teable db push -m "Apply reviewed project changes"
 ## Reuse a checkout safely
 
 - When initializing from a saved checkout, use `db clone --from-snapshot <file>` with the **complete immutable VCS checkout response**, not a display review, row export, or hand-built JSON substitute.
+- For a durable logical **promotion backup directory**, use `db clone --from-backup <dir>` (CLI 0.6.60 or later), not `--from-snapshot`. Restore into a separate target and validate it with the [Data PR promotion workflow](data-promotion-guide.md) before export; restoration is not a remote apply.
 - To enroll an existing PGlite clone without replacing it, use `db clone --adopt-existing` only for a compatible, clean clone. If enrollment fails, investigate compatibility or pending edits; do not fall back to `--force` and erase the workspace.
 - For selected-row export through Builder Data PRs rather than ordinary upstream push, follow the separate [Data PR promotion workflow](data-promotion-guide.md).
 

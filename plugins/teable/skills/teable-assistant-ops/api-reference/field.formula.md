@@ -94,8 +94,8 @@ All 80 available functions:
   COUNTA(value1, [value2, ...])                            → number
   COUNT(value1, [value2, ...])                             → number
   ARRAY_JOIN(array, [separator])                           → string
-  ARRAY_UNIQUE(array)                                      → array
-  ARRAY_FLATTEN(array)                                     → array
+  ARRAY_UNIQUE(array1, [array2, ...])                      → array
+  ARRAY_FLATTEN(array1, [array2, ...])                     → array
   ARRAY_COMPACT(array)                                     → array
   RECORD_ID()                                              → string
   AUTO_NUMBER()                                            → number
