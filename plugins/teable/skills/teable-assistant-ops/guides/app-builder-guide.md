@@ -19,6 +19,7 @@ For editable local checkouts, sync and version rollback, use [Local App Developm
 - **AI access** — `app ai-enable` + `app ai-docs` (see [AI in apps](#ai-in-apps))
 - **End-user login** — `app login-config` (see [App login / authentication](#app-login--authentication))
 - **Publishing** — `app publish` / `app status` / `app unpublish` (see [Publishing](#publishing))
+- **Payments** — preview setup and explicitly requested real payments (see [Stripe payments](stripe-guide.md))
 
 ```bash
 # Create new app
@@ -75,7 +76,7 @@ The default delivery mode is `queue`: use it for a new or independent request th
 
 ## Publishing
 
-A generated app runs in preview until published:
+A generated app runs in preview until published. To enable real payments, use the [Stripe live-publication workflow](stripe-guide.md), not ordinary publication alone:
 
 ```bash
 teable app publish --app-id appXXX     # deploy the app; returns success / failed / deploying
