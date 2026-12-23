@@ -1,6 +1,6 @@
 {
   "name": "teable",
-  "version": "0.6.59",
+  "version": "0.6.62",
   "description": "Teable AI Tools CLI for operating Teable projects, tables, fields, views, records, SQL read queries, and related app/automation workflows with a safe read-before-write process.",
   "options": [
     {
@@ -12,11 +12,11 @@
       "description": "Show CLI version"
     }
   ],
-  "help": "Usage: teable [options] [command]\n\nTeable AI Tools CLI for operating Teable projects, tables, fields, views, records, SQL read queries,\nand related app/automation workflows with a safe read-before-write process.\n\nOptions:\n  -V, --version                Show CLI version\n  --debug                      Enable debug output (verbose logging to stderr)\n  -h, --help                   display help for command\n\nSetup:\n  auth|init [options]          Manage auth for teable\n  config                       Manage project-level CLI configuration\n  link [options] [baseId]      Bind this directory to a project so commands here need no --base-id\n  upgrade                      Upgrade the Teable CLI to the latest version\n\nResources:\n  query                        query operations (schema, execute, library, inline, explain,\n                               manifest-schema, validate, generate, lint, deps, coverage, repairs,\n                               repair-apply, repair-dismiss)\n  operation                    operation operations (capabilities, preview)\n  media                        media operations (generate, get, cancel)\n  base                         project operations (create, get, list, update, delete)\n  db                           db operations (clone, status, diff, rollback, pull, conflicts,\n                               resolve, push, serve)\n  template                     template operations (search, install, status, extract, check, submit,\n                               guide, guide-save)\n  table                        table operations (create, get, update, delete)\n  field                        field operations (create, get, update, delete, ai-docs, ai-fill,\n                               ai-status)\n  record                       record operations (create, get, update, delete, count, stats)\n  import                       import operations (file, airtable, google-sheet, status)\n  view                         view operations (create, get, update, delete)\n  app                          app operations (list, get-code, create, update, delete, publish,\n                               status, unpublish, login-config, ai-docs, ai-enable, init, clone,\n                               pull, push, schema, signin, versions, rollback)\n  automation                   automation operations (list, get, update, activate, setup-trigger,\n                               delete, test-node, delete-node, generate-script, generate-flowchart,\n                               get-script-input, get-runs, get-run)\n  routine                      routine operations (create, list, get, update, activate, deactivate,\n                               delete, run-now, get-runs, get-run)\n  authority                    authority operations (get, export, diff, apply, enable, disable,\n                               role-list, role-get, role-delete, role-duplicate)\n  folder                       folder operations (create, update, delete, move)\n  artifact                     artifact operations (list, create, update, get, share)\n  scrape                       scrape operations (search, inspect, run, status)\n  integration                  integration operations (connect, list, get-token, search)\n  env                          env operations (list, set, update, delete)\n  secret                       secret operations (list, set, grant, revoke, delete)\n  sandbox                      sandbox operations (tool)\n  skill                        skill operations (list, import-github, import-file, update)\n\nTools:\n  get-node-tree [options]      Get the tree structure of all nodes (tables, automations, apps, etc.)\n                               in a project\n  search-api [options]         Search available APIs by description to find the right endpoint\n  get-doc [options]            Get documentation for a topic\n  tools                        Tool discovery and metadata commands\n  sql-query [options]          Run read-only SQL for explicit SQL requests or unsupported structured\n                               queries\n  get-collaborators [options]  Get collaborators in the current project with pagination and search\n  usage [options]              Show the space's plan, included features, limits, current usage and\n                               credits left this cycle\n  upload-attachment [options]  Upload a local file as an attachment\n  call-api [options]           Call any Teable API (axios-style: method, url, params, data)\n  send-email [options]         Send an email to one or more recipients (system SMTP by default, or\n                               --smtp for a custom transport)\n  feedback [options]           Send a bug report, feature request or usage question as feedback\n\nCommands:\n  help [command]               display help for command\n\nProject = API base (bse-prefixed ID). Commands use teable base and --base-id.\n\nExamples:\n  teable table get --table-id tblXXXX            List table metadata\n  teable record get --table-id tblXXXX           Query records\n  teable table create --name Tasks --fields '[\"Title:text\",\"Status:sel:Todo,Done\"]'\n",
+  "help": "Usage: teable [options] [command]\n\nTeable AI Tools CLI for operating Teable projects, tables, fields, views, records, SQL read queries,\nand related app/automation workflows with a safe read-before-write process.\n\nOptions:\n  -V, --version                Show CLI version\n  --debug                      Enable debug output (verbose logging to stderr)\n  -h, --help                   display help for command\n\nSetup:\n  auth|init [options]          Manage auth for teable\n  config                       Manage project-level CLI configuration\n  link [options] [baseId]      Bind this directory to a project so commands here need no --base-id\n  upgrade                      Upgrade the Teable CLI to the latest version\n\nResources:\n  query                        query operations (schema, execute, library, inline, explain,\n                               manifest-schema, validate, generate, lint, deps, coverage, repairs,\n                               repair-apply, repair-dismiss)\n  domain                       domain operations (check, story, plan, apply, generate, sync, verify,\n                               introspect, pull, call)\n  operation                    operation operations (capabilities, preview)\n  media                        media operations (generate, get, cancel)\n  base                         project operations (create, get, list, update, delete)\n  db                           db operations (clone, status, diff, rollback, pull, conflicts,\n                               resolve, push, serve)\n  template                     template operations (search, install, status, extract, check, submit,\n                               guide, guide-save)\n  table                        table operations (create, get, update, delete)\n  field                        field operations (create, get, update, delete, ai-docs, ai-fill,\n                               ai-status)\n  record                       record operations (create, get, update, delete, count, stats)\n  import                       import operations (file, airtable, google-sheet, status)\n  view                         view operations (create, get, update, delete)\n  app                          app operations (list, get-code, create, update, delete, publish,\n                               status, unpublish, login-config, ai-docs, ai-enable, init, clone,\n                               pull, push, schema, signin, versions, rollback, stripe-setup,\n                               stripe-status, stripe-publish-live, version-usage, prune-versions)\n  automation                   automation operations (list, get, update, activate, setup-trigger,\n                               delete, test-node, delete-node, generate-script, generate-flowchart,\n                               get-script-input, get-runs, get-run)\n  routine                      routine operations (create, list, get, update, activate, deactivate,\n                               delete, run-now, get-runs, get-run)\n  authority                    authority operations (get, export, diff, apply, enable, disable,\n                               role-list, role-get, role-delete, role-duplicate)\n  folder                       folder operations (create, update, delete, move)\n  artifact                     artifact operations (list, create, update, get, share)\n  scrape                       scrape operations (search, inspect, run, status)\n  integration                  integration operations (connect, list, get-token, search)\n  env                          env operations (list, set, update, delete)\n  secret                       secret operations (list, set, grant, revoke, delete)\n  sandbox                      sandbox operations (tool)\n  skill                        skill operations (list, import-github, import-file, update)\n\nTools:\n  get-node-tree [options]      Get the tree structure of all nodes (tables, automations, apps, etc.)\n                               in a project\n  search-api [options]         Search available APIs by description to find the right endpoint\n  get-doc [options] [topic]    Get documentation for a topic\n  tools                        Tool discovery and metadata commands\n  sql-query [options]          Run read-only SQL for explicit SQL requests or unsupported structured\n                               queries\n  get-collaborators [options]  Get collaborators in the current project with pagination and search\n  usage [options]              Show the space's plan, included features, limits, current usage and\n                               credits left this cycle\n  upload-attachment [options]  Upload a local file as an attachment\n  call-api [options]           Call any Teable API (axios-style: method, url, params, data)\n  send-email [options]         Send an email to one or more recipients (system SMTP by default, or\n                               --smtp for a custom transport)\n  feedback [options]           Send a bug report, feature request or usage question as feedback\n\nCommands:\n  help [command]               display help for command\n\nProject = API base (bse-prefixed ID). Commands use teable base and --base-id.\n\nExamples:\n  teable table get --table-id tblXXXX            List table metadata\n  teable record get --table-id tblXXXX           Query records\n  teable table create --name Tasks --fields '[\"Title:text\",\"Status:sel:Todo,Done\"]'\n",
   "commands": [
     {
       "name": "app",
-      "description": "app operations (list, get-code, create, update, delete, publish, status, unpublish, login-config, ai-docs, ai-enable, init, clone, pull, push, schema, signin, versions, rollback)",
+      "description": "app operations (list, get-code, create, update, delete, publish, status, unpublish, login-config, ai-docs, ai-enable, init, clone, pull, push, schema, signin, versions, rollback, stripe-setup, stripe-status, stripe-publish-live, version-usage, prune-versions)",
       "subcommands": [
         {
           "name": "ai-docs",
@@ -261,6 +261,10 @@
               "description": "Folder to place the new app in (`folderId` from the project node tree); omit for project root."
             },
             {
+              "flags": "--framework <framework>",
+              "description": "Target app framework (nextjs; defaults to nextjs)"
+            },
+            {
               "flags": "--local",
               "description": "Execute against the local cloned VCS PGlite database (.teable/vcs/pglite) instead of remote server"
             },
@@ -284,7 +288,7 @@
               "required": true
             }
           ],
-          "help": "Usage: teable app init [options]\n\nCreate a new Teable app and check out its repository locally for development with your own tools\n(not the in-app App Builder).\n\nWhat it does:\n  1. Creates the app in the current project and writes the platform scaffold as version 1.\n  2. Clones the app repository into <dir> with the git remote named `teable`.\n  3. Writes AGENTS.md, CLAUDE.md, .env and the table-schema context files (teable.md,\nschema/*.json).\n\nParameters:\n  - name (required): app name\n  - dir: target directory (default: ./<app-name>)\n  - folderId: project folder for the app\n\nThen: cd <dir>, read CLAUDE.md, `pnpm install && pnpm dev`, and use `teable app push` to save\nversions.\nRequires app create permission (project Owner/Creator) and a deployment with a git registry.\n\nOptions:\n  --name <name>           Name of the new app\n  --dir <dir>             Directory to create the checkout in (must be empty or absent). Defaults to\n                          a folder named after the app in the current directory.\n  --folder-id <folderId>  Folder to place the new app in (`folderId` from the project node tree);\n                          omit for project root.\n  -b, --base-id <baseId>  Target project ID (required, e.g. bseXXXX). Set default: `teable config\n                          base-id <id>`.\n  --local                 Execute against the local cloned VCS PGlite database (.teable/vcs/pglite)\n                          instead of remote server\n  --token <token>         Personal access token; falls back to TEABLE_TOKEN env var\n  --endpoint <endpoint>   Teable API server base URL; falls back to TEABLE_ENDPOINT env var, then\n                          saved config\n  --pretty                Indent JSON for human readability (default: false)\n  -h, --help              display help for command\n",
+          "help": "Usage: teable app init [options]\n\nCreate a new Teable app and check out its repository locally for development with your own tools\n(not the in-app App Builder).\n\nWhat it does:\n  1. Creates the app in the current project and writes the platform scaffold as version 1.\n  2. Clones the app repository into <dir> with the git remote named `teable`.\n  3. Writes AGENTS.md, CLAUDE.md, .env and the table-schema context files (teable.md,\nschema/*.json).\n\nParameters:\n  - name (required): app name\n  - dir: target directory (default: ./<app-name>)\n  - folderId: project folder for the app\n\nThen: cd <dir>, read CLAUDE.md, `pnpm install && pnpm dev`, and use `teable app push` to save\nversions.\nRequires app create permission (project Owner/Creator) and a deployment with a git registry.\n\nOptions:\n  --name <name>            Name of the new app\n  --dir <dir>              Directory to create the checkout in (must be empty or absent). Defaults\n                           to a folder named after the app in the current directory.\n  --folder-id <folderId>   Folder to place the new app in (`folderId` from the project node tree);\n                           omit for project root.\n  --framework <framework>  Target app framework (nextjs; defaults to nextjs)\n  -b, --base-id <baseId>   Target project ID (required, e.g. bseXXXX). Set default: `teable config\n                           base-id <id>`.\n  --local                  Execute against the local cloned VCS PGlite database (.teable/vcs/pglite)\n                           instead of remote server\n  --token <token>          Personal access token; falls back to TEABLE_TOKEN env var\n  --endpoint <endpoint>    Teable API server base URL; falls back to TEABLE_ENDPOINT env var, then\n                           saved config\n  --pretty                 Indent JSON for human readability (default: false)\n  -h, --help               display help for command\n",
           "availability": "managed-sandbox-disabled"
         },
         {
@@ -360,6 +364,47 @@
             }
           ],
           "help": "Usage: teable app login-config [options]\n\nConfigure login/authentication for an app.\n\nUse this tool to enable, update, or disable login for a generated app.\nWhen enabled, end-users of the app must authenticate before accessing it.\n\nParameters:\n  appId (required): The app ID\n  loginConfig (required): Login configuration object, or null to disable. It replaces the whole\nconfig: to add a provider, resend the current config with the provider appended\n\nloginConfig fields:\n  enabled: true to enable login, false to disable\n  userTableId: table ID that stores user records\n  emailFieldId: field ID of the email column in the user table\n  providers: array of login providers, each with a \"type\" field:\n    - { \"type\": \"email-otp\" }: Email one-time password login\n    - { \"type\": \"google\" }: Google OAuth login\n    - { \"type\": \"teable\" }: Teable OAuth login\n    - { \"type\": \"oidc\" }: SSO login through the identity provider the instance admin configured\n  access (optional): access control configuration:\n    - mode: \"open\" (anyone can sign up), \"domain\" (restrict to email domains), \"existing-only\" (only\nexisting users)\n    - domains: array of allowed email domains (only for \"domain\" mode)\n\nExamples:\n  Enable email OTP: { enabled: true, userTableId: \"tblXXX\", emailFieldId: \"fldXXX\", providers: [{\ntype: \"email-otp\" }] }\n  Disable login: null\n\nOptions:\n  --app-id <appId>        The ID of the app to configure login for\n  --login-config <json>   Login configuration object, or null to disable login entirely\n  -b, --base-id <baseId>  Target project ID (required, e.g. bseXXXX). Set default: `teable config\n                          base-id <id>`.\n  --local                 Execute against the local cloned VCS PGlite database (.teable/vcs/pglite)\n                          instead of remote server\n  --token <token>         Personal access token; falls back to TEABLE_TOKEN env var\n  --endpoint <endpoint>   Teable API server base URL; falls back to TEABLE_ENDPOINT env var, then\n                          saved config\n  --pretty                Indent JSON for human readability (default: false)\n  -h, --help              display help for command\n"
+        },
+        {
+          "name": "prune-versions",
+          "summary": "Delete old app versions to free repository space",
+          "description": "Delete every app version older than keepFrom and cut the git history there, freeing repository space.\nThe current version and the published version are always kept. Irreversible: deleted versions can no longer be restored or rolled back to.\nReturns the measured repository size afterwards.",
+          "options": [
+            {
+              "flags": "--app-id <appId>",
+              "description": "App id (appXXXX). Defaults to the app of the enclosing checkout (.teable/app.json).",
+              "required": true
+            },
+            {
+              "flags": "--endpoint <endpoint>",
+              "description": "Teable API server base URL; falls back to TEABLE_ENDPOINT env var, then saved config"
+            },
+            {
+              "flags": "--keep-from <n>",
+              "description": "Oldest version to keep, a fromVersion from `teable app version-usage`",
+              "required": true
+            },
+            {
+              "flags": "--local",
+              "description": "Execute against the local cloned VCS PGlite database (.teable/vcs/pglite) instead of remote server"
+            },
+            {
+              "flags": "--pretty",
+              "description": "Indent JSON for human readability",
+              "default": false
+            },
+            {
+              "flags": "--token <token>",
+              "description": "Personal access token; falls back to TEABLE_TOKEN env var"
+            },
+            {
+              "flags": "-b, --base-id <baseId>",
+              "description": "Target project ID (required, e.g. bseXXXX). Set default: `teable config base-id <id>`.",
+              "required": true
+            }
+          ],
+          "help": "Usage: teable app prune-versions [options]\n\nDelete every app version older than keepFrom and cut the git history there, freeing repository\nspace.\nThe current version and the published version are always kept. Irreversible: deleted versions can no\nlonger be restored or rolled back to.\nReturns the measured repository size afterwards.\n\nOptions:\n  --app-id <appId>        App id (appXXXX). Defaults to the app of the enclosing checkout\n                          (.teable/app.json).\n  --keep-from <n>         Oldest version to keep, a fromVersion from `teable app version-usage`\n  -b, --base-id <baseId>  Target project ID (required, e.g. bseXXXX). Set default: `teable config\n                          base-id <id>`.\n  --local                 Execute against the local cloned VCS PGlite database (.teable/vcs/pglite)\n                          instead of remote server\n  --token <token>         Personal access token; falls back to TEABLE_TOKEN env var\n  --endpoint <endpoint>   Teable API server base URL; falls back to TEABLE_ENDPOINT env var, then\n                          saved config\n  --pretty                Indent JSON for human readability (default: false)\n  -h, --help              display help for command\n",
+          "availability": "managed-sandbox-disabled"
         },
         {
           "name": "publish",
@@ -439,7 +484,7 @@
         {
           "name": "push",
           "summary": "Push a local app checkout to Teable and record it as a new app version",
-          "description": "Save a local app checkout to Teable: commit (optional), pre-check, push to the app repository, and record the commit as a new app version. Teable then refreshes a running preview of the app and notes the change in the app chat.\n\nPre-checks that stop the push:\n  - platform-owned (locked) files were modified — revert them, the platform rewrites them anyway\n  - an env file or the CLI config (.teable/cli) is tracked, or a commit about to be pushed touches one — secrets never go into the repository, not even into its history\n  - the app repository moved ahead of the checkout — run `teable app pull` first\n\nAfter the push it warns when tables changed in Teable since the last sync (`schemaChanges`): run `teable app schema` and check the code that uses them.\n\nParameters:\n  - message: commit subject for uncommitted changes; also the version description\n  - dir: checkout directory (default: found from the current directory)\n\nPublishing is separate: run `teable app publish --wait` only when the user asks.",
+          "description": "Save a local app checkout to Teable: commit (optional), pre-check, push to the app repository, and record the commit as a new app version. Teable then refreshes a running preview of the app and notes the change in the app chat.\n\nPre-checks that stop the push:\n  - platform-owned (locked) files were modified — revert them, the platform rewrites them anyway\n  - an env file or the CLI config (.teable/cli) is tracked, or a commit about to be pushed touches one — secrets never go into the repository, not even into its history\n  - the app repository moved ahead of the checkout — run `teable app pull` first\n\nAfter the push it warns when tables changed in Teable since the last sync (`schemaChanges`): run `teable app schema` and check the code that uses them.\nIt also warns when the app repository passed 80% of its size limit (`repositorySizeWarning`): run `teable app version-usage` before offering the user to move large files out of the repository or delete old versions.\n\nParameters:\n  - message: commit subject for uncommitted changes; also the version description\n  - dir: checkout directory (default: found from the current directory)\n\nPublishing is separate: run `teable app publish --wait` only when the user asks.",
           "options": [
             {
               "flags": "--dir <dir>",
@@ -477,7 +522,7 @@
               "description": "Commit subject for uncommitted changes (a user-facing sentence describing the visible result). Also used as the Teable version description. Without it the working tree must already be committed."
             }
           ],
-          "help": "Usage: teable app push [options]\n\nSave a local app checkout to Teable: commit (optional), pre-check, push to the app repository, and\nrecord the commit as a new app version. Teable then refreshes a running preview of the app and notes\nthe change in the app chat.\n\nPre-checks that stop the push:\n  - platform-owned (locked) files were modified — revert them, the platform rewrites them anyway\n  - an env file or the CLI config (.teable/cli) is tracked, or a commit about to be pushed touches\none — secrets never go into the repository, not even into its history\n  - the app repository moved ahead of the checkout — run `teable app pull` first\n\nAfter the push it warns when tables changed in Teable since the last sync (`schemaChanges`): run\n`teable app schema` and check the code that uses them.\n\nParameters:\n  - message: commit subject for uncommitted changes; also the version description\n  - dir: checkout directory (default: found from the current directory)\n\nPublishing is separate: run `teable app publish --wait` only when the user asks.\n\nOptions:\n  -m, --message <subject>  Commit subject for uncommitted changes (a user-facing sentence describing\n                           the visible result). Also used as the Teable version description. Without\n                           it the working tree must already be committed.\n  --dir <dir>              App checkout directory; defaults to the one containing the current\n                           directory.\n  --skip-lint              Skip the local teable/queries.yaml lint (the server still validates it)\n                           (default: false)\n  -b, --base-id <baseId>   Target project ID (required, e.g. bseXXXX). Set default: `teable config\n                           base-id <id>`.\n  --local                  Execute against the local cloned VCS PGlite database (.teable/vcs/pglite)\n                           instead of remote server\n  --token <token>          Personal access token; falls back to TEABLE_TOKEN env var\n  --endpoint <endpoint>    Teable API server base URL; falls back to TEABLE_ENDPOINT env var, then\n                           saved config\n  --pretty                 Indent JSON for human readability (default: false)\n  -h, --help               display help for command\n",
+          "help": "Usage: teable app push [options]\n\nSave a local app checkout to Teable: commit (optional), pre-check, push to the app repository, and\nrecord the commit as a new app version. Teable then refreshes a running preview of the app and notes\nthe change in the app chat.\n\nPre-checks that stop the push:\n  - platform-owned (locked) files were modified — revert them, the platform rewrites them anyway\n  - an env file or the CLI config (.teable/cli) is tracked, or a commit about to be pushed touches\none — secrets never go into the repository, not even into its history\n  - the app repository moved ahead of the checkout — run `teable app pull` first\n\nAfter the push it warns when tables changed in Teable since the last sync (`schemaChanges`): run\n`teable app schema` and check the code that uses them.\nIt also warns when the app repository passed 80% of its size limit (`repositorySizeWarning`): run\n`teable app version-usage` before offering the user to move large files out of the repository or\ndelete old versions.\n\nParameters:\n  - message: commit subject for uncommitted changes; also the version description\n  - dir: checkout directory (default: found from the current directory)\n\nPublishing is separate: run `teable app publish --wait` only when the user asks.\n\nOptions:\n  -m, --message <subject>  Commit subject for uncommitted changes (a user-facing sentence describing\n                           the visible result). Also used as the Teable version description. Without\n                           it the working tree must already be committed.\n  --dir <dir>              App checkout directory; defaults to the one containing the current\n                           directory.\n  --skip-lint              Skip the local teable/queries.yaml lint (the server still validates it)\n                           (default: false)\n  -b, --base-id <baseId>   Target project ID (required, e.g. bseXXXX). Set default: `teable config\n                           base-id <id>`.\n  --local                  Execute against the local cloned VCS PGlite database (.teable/vcs/pglite)\n                           instead of remote server\n  --token <token>          Personal access token; falls back to TEABLE_TOKEN env var\n  --endpoint <endpoint>    Teable API server base URL; falls back to TEABLE_ENDPOINT env var, then\n                           saved config\n  --pretty                 Indent JSON for human readability (default: false)\n  -h, --help               display help for command\n",
           "availability": "managed-sandbox-disabled"
         },
         {
@@ -644,6 +689,117 @@
           "help": "Usage: teable app status [options]\n\nCheck app publish/deployment status after publish returns \"deploying\".\n\nOptions:\n  --app-id <appId>        App id (appXXXX)\n  -b, --base-id <baseId>  Target project ID (required, e.g. bseXXXX). Set default: `teable config\n                          base-id <id>`.\n  --local                 Execute against the local cloned VCS PGlite database (.teable/vcs/pglite)\n                          instead of remote server\n  --token <token>         Personal access token; falls back to TEABLE_TOKEN env var\n  --endpoint <endpoint>   Teable API server base URL; falls back to TEABLE_ENDPOINT env var, then\n                          saved config\n  --pretty                Indent JSON for human readability (default: false)\n  -h, --help              display help for command\n"
         },
         {
+          "name": "stripe-publish-live",
+          "summary": "Enable real payments and publish the current app. Requires completed Stripe setup",
+          "description": "Enable real payments and publish the current app when the user requests it. Requires completed Stripe setup. If deploying, poll app status, then check stripe-status before reporting success.",
+          "options": [
+            {
+              "flags": "--app-id <appId>",
+              "description": "App id; defaults to TEABLE_APP_ID"
+            },
+            {
+              "flags": "--endpoint <endpoint>",
+              "description": "Teable API server base URL; falls back to TEABLE_ENDPOINT env var, then saved config"
+            },
+            {
+              "flags": "--local",
+              "description": "Execute against the local cloned VCS PGlite database (.teable/vcs/pglite) instead of remote server"
+            },
+            {
+              "flags": "--pretty",
+              "description": "Indent JSON for human readability",
+              "default": false
+            },
+            {
+              "flags": "--token <token>",
+              "description": "Personal access token; falls back to TEABLE_TOKEN env var"
+            },
+            {
+              "flags": "-b, --base-id <baseId>",
+              "description": "Target project ID (required, e.g. bseXXXX). Set default: `teable config base-id <id>`.",
+              "required": true
+            }
+          ],
+          "help": "Usage: teable app stripe-publish-live [options]\n\nEnable real payments and publish the current app when the user requests it. Requires completed\nStripe setup. If deploying, poll app status, then check stripe-status before reporting success.\n\nOptions:\n  --app-id <appId>        App id; defaults to TEABLE_APP_ID\n  -b, --base-id <baseId>  Target project ID (required, e.g. bseXXXX). Set default: `teable config\n                          base-id <id>`.\n  --local                 Execute against the local cloned VCS PGlite database (.teable/vcs/pglite)\n                          instead of remote server\n  --token <token>         Personal access token; falls back to TEABLE_TOKEN env var\n  --endpoint <endpoint>   Teable API server base URL; falls back to TEABLE_ENDPOINT env var, then\n                          saved config\n  --pretty                Indent JSON for human readability (default: false)\n  -h, --help              display help for command\n"
+        },
+        {
+          "name": "stripe-setup",
+          "summary": "Set up Stripe for preview payments. Does not enable real payments",
+          "description": "Set up Stripe for preview payments. Does not enable real payments.\nSafe to run when already set up. Credentials are managed automatically.\nOutput matches stripe-status (plus alreadyEnabled).\n\n--country is the business registration country (ISO2); it cannot be changed later.\nMainland China (CN) is not supported.\n\nNo key value is ever printed. Read stripe.md for payment patterns.",
+          "options": [
+            {
+              "flags": "--app-id <appId>",
+              "description": "App id (appXXXX); defaults to TEABLE_APP_ID"
+            },
+            {
+              "flags": "--country <code>",
+              "description": "Country of the user's business, ISO 3166-1 alpha-2 (e.g. US, HK, SG)",
+              "required": true
+            },
+            {
+              "flags": "--email <email>",
+              "description": "Contact email for setup reminders; defaults to the current user"
+            },
+            {
+              "flags": "--endpoint <endpoint>",
+              "description": "Teable API server base URL; falls back to TEABLE_ENDPOINT env var, then saved config"
+            },
+            {
+              "flags": "--local",
+              "description": "Execute against the local cloned VCS PGlite database (.teable/vcs/pglite) instead of remote server"
+            },
+            {
+              "flags": "--pretty",
+              "description": "Indent JSON for human readability",
+              "default": false
+            },
+            {
+              "flags": "--token <token>",
+              "description": "Personal access token; falls back to TEABLE_TOKEN env var"
+            },
+            {
+              "flags": "-b, --base-id <baseId>",
+              "description": "Target project ID (required, e.g. bseXXXX). Set default: `teable config base-id <id>`.",
+              "required": true
+            }
+          ],
+          "help": "Usage: teable app stripe-setup [options]\n\nSet up Stripe for preview payments. Does not enable real payments.\nSafe to run when already set up. Credentials are managed automatically.\nOutput matches stripe-status (plus alreadyEnabled).\n\n--country is the business registration country (ISO2); it cannot be changed later.\nMainland China (CN) is not supported.\n\nNo key value is ever printed. Read stripe.md for payment patterns.\n\nOptions:\n  --app-id <appId>        App id (appXXXX); defaults to TEABLE_APP_ID\n  --country <code>        Country of the user's business, ISO 3166-1 alpha-2 (e.g. US, HK, SG)\n  --email <email>         Contact email for setup reminders; defaults to the current user\n  -b, --base-id <baseId>  Target project ID (required, e.g. bseXXXX). Set default: `teable config\n                          base-id <id>`.\n  --local                 Execute against the local cloned VCS PGlite database (.teable/vcs/pglite)\n                          instead of remote server\n  --token <token>         Personal access token; falls back to TEABLE_TOKEN env var\n  --endpoint <endpoint>   Teable API server base URL; falls back to TEABLE_ENDPOINT env var, then\n                          saved config\n  --pretty                Indent JSON for human readability (default: false)\n  -h, --help              display help for command\n"
+        },
+        {
+          "name": "stripe-status",
+          "summary": "Get payment readiness, deployed mode, and the next required action",
+          "description": "Get payment readiness and the next action. deployedMode is the online mode;\npublishedMode is the requested setting. Follow nextAction; read stripe.md for details.",
+          "options": [
+            {
+              "flags": "--app-id <appId>",
+              "description": "App id (appXXXX); defaults to TEABLE_APP_ID"
+            },
+            {
+              "flags": "--endpoint <endpoint>",
+              "description": "Teable API server base URL; falls back to TEABLE_ENDPOINT env var, then saved config"
+            },
+            {
+              "flags": "--local",
+              "description": "Execute against the local cloned VCS PGlite database (.teable/vcs/pglite) instead of remote server"
+            },
+            {
+              "flags": "--pretty",
+              "description": "Indent JSON for human readability",
+              "default": false
+            },
+            {
+              "flags": "--token <token>",
+              "description": "Personal access token; falls back to TEABLE_TOKEN env var"
+            },
+            {
+              "flags": "-b, --base-id <baseId>",
+              "description": "Target project ID (required, e.g. bseXXXX). Set default: `teable config base-id <id>`.",
+              "required": true
+            }
+          ],
+          "help": "Usage: teable app stripe-status [options]\n\nGet payment readiness and the next action. deployedMode is the online mode;\npublishedMode is the requested setting. Follow nextAction; read stripe.md for details.\n\nOptions:\n  --app-id <appId>        App id (appXXXX); defaults to TEABLE_APP_ID\n  -b, --base-id <baseId>  Target project ID (required, e.g. bseXXXX). Set default: `teable config\n                          base-id <id>`.\n  --local                 Execute against the local cloned VCS PGlite database (.teable/vcs/pglite)\n                          instead of remote server\n  --token <token>         Personal access token; falls back to TEABLE_TOKEN env var\n  --endpoint <endpoint>   Teable API server base URL; falls back to TEABLE_ENDPOINT env var, then\n                          saved config\n  --pretty                Indent JSON for human readability (default: false)\n  -h, --help              display help for command\n"
+        },
+        {
           "name": "unpublish",
           "summary": "Unpublish an app",
           "description": "Unpublish an app.",
@@ -739,6 +895,42 @@
           "help": "Usage: teable app update [options]\n\nBuild or modify a web application with Teable integration.\n\nActions:\n  create: Create a new app\n  update: Modify an existing app\n\nParameters:\n  action: create or update (required)\n  name: App name (optional)\n  prompt: App-building prompt for teable app create/update CLI (required)\n  appId: App ID to update (required for update action)\n  tableIds: Table IDs to include in app context (optional)\n  attachmentTokens: Image tokens for UI reference (optional)\n  sendMode: queue or steer, update action only (optional)\n\nBusy app builder (update action):\n  Default (queue): a busy app queues the prompt; it runs automatically when the current generation\nfinishes.\n  steer: redirect the in-flight generation with the prompt instead of waiting; use it to adjust work\nthat is already running. Falls back to queue when nothing is running.\n\nImportant rules for prompt:\n  First complete any requested setup, table inspection, analysis, or data changes.\n  Do not pass setup, analysis, or data-seeding steps to App Builder.\n  Include only the app purpose, UI/workflow, explicit constraints, relevant table IDs, and verified\ndata context.\n  Keep the user intent without adding extra features or details.\n  Do not use markdown formatting in the prompt.\n  Do not specify technology stack unless the user explicitly requests it.\n\nWorkflow:\n  Use get-apps tool first to check existing apps.\n  If a matching app exists, use update action.\n  Otherwise, use create action.\n\nOptions:\n  --prompt <prompt>                App-building prompt. Include only app goals, constraints, and\n                                   verified data context.\n  --name <name>                    Name for the app\n  --table-ids <jsonArray>          Optional array of table IDs to include in the app context\n  --attachment-tokens <jsonArray>  Optional array of attachment tokens (screenshots, designs, etc.)\n  --folder-id <folderId>           Folder to place the new app in (`folderId` from Active Tab Meta);\n                                   omit for project root.\n  --app-id <appId>                 App ID to update (required for \"update\" action)\n  --send-mode <mode>               Delivery mode when the app builder is already generating (update\n                                   action only). \"queue\" (default): runs as its own generation after\n                                   the current one finishes — for new or independent requests.\n                                   \"steer\": injected into the ongoing generation so the builder\n                                   takes it into account mid-run — for messages aimed at the work in\n                                   progress (correcting, refining, or adding to what is being built\n                                   right now).\n  -b, --base-id <baseId>           Target project ID (required, e.g. bseXXXX). Set default: `teable\n                                   config base-id <id>`.\n  --local                          Execute against the local cloned VCS PGlite database\n                                   (.teable/vcs/pglite) instead of remote server\n  --token <token>                  Personal access token; falls back to TEABLE_TOKEN env var\n  --endpoint <endpoint>            Teable API server base URL; falls back to TEABLE_ENDPOINT env\n                                   var, then saved config\n  --pretty                         Indent JSON for human readability (default: false)\n  -h, --help                       display help for command\n"
         },
         {
+          "name": "version-usage",
+          "summary": "Show where an app's version history takes repository space",
+          "description": "Show where an app's saved versions take space in its git repository, which has a fixed size limit (usedMB / limitMB) that can't be raised.\nRows are version ranges, newest first: addedMB is what the range stored, largestAdded the biggest file it added,\nkeptMB the estimated repository size if history is kept from the range's fromVersion on (the published version is always kept and counted).\nlatestOnlyMB is keptMB when only the newest version is kept: the least that deleting versions can reach. Pruning aims to keep keptMB under 70% of limitMB, below the 80% push warning.\nkeptMB is an estimate and can come out about 1% low (pack indexes are not counted).\nWhen github is set the app syncs to that repository: start no later than github.syncedVersion, since GitHub only takes versions whose earlier history it already has.\nUse it when a save fails with \"repository size exceeds\" or a push reports `repositorySizeWarning`, then pick a start for `teable app prune-versions --keep-from <fromVersion>`.",
+          "options": [
+            {
+              "flags": "--app-id <appId>",
+              "description": "App id (appXXXX). Defaults to the app of the enclosing checkout (.teable/app.json).",
+              "required": true
+            },
+            {
+              "flags": "--endpoint <endpoint>",
+              "description": "Teable API server base URL; falls back to TEABLE_ENDPOINT env var, then saved config"
+            },
+            {
+              "flags": "--local",
+              "description": "Execute against the local cloned VCS PGlite database (.teable/vcs/pglite) instead of remote server"
+            },
+            {
+              "flags": "--pretty",
+              "description": "Indent JSON for human readability",
+              "default": false
+            },
+            {
+              "flags": "--token <token>",
+              "description": "Personal access token; falls back to TEABLE_TOKEN env var"
+            },
+            {
+              "flags": "-b, --base-id <baseId>",
+              "description": "Target project ID (required, e.g. bseXXXX). Set default: `teable config base-id <id>`.",
+              "required": true
+            }
+          ],
+          "help": "Usage: teable app version-usage [options]\n\nShow where an app's saved versions take space in its git repository, which has a fixed size limit\n(usedMB / limitMB) that can't be raised.\nRows are version ranges, newest first: addedMB is what the range stored, largestAdded the biggest\nfile it added,\nkeptMB the estimated repository size if history is kept from the range's fromVersion on (the\npublished version is always kept and counted).\nlatestOnlyMB is keptMB when only the newest version is kept: the least that deleting versions can\nreach. Pruning aims to keep keptMB under 70% of limitMB, below the 80% push warning.\nkeptMB is an estimate and can come out about 1% low (pack indexes are not counted).\nWhen github is set the app syncs to that repository: start no later than github.syncedVersion, since\nGitHub only takes versions whose earlier history it already has.\nUse it when a save fails with \"repository size exceeds\" or a push reports `repositorySizeWarning`,\nthen pick a start for `teable app prune-versions --keep-from <fromVersion>`.\n\nOptions:\n  --app-id <appId>        App id (appXXXX). Defaults to the app of the enclosing checkout\n                          (.teable/app.json).\n  -b, --base-id <baseId>  Target project ID (required, e.g. bseXXXX). Set default: `teable config\n                          base-id <id>`.\n  --local                 Execute against the local cloned VCS PGlite database (.teable/vcs/pglite)\n                          instead of remote server\n  --token <token>         Personal access token; falls back to TEABLE_TOKEN env var\n  --endpoint <endpoint>   Teable API server base URL; falls back to TEABLE_ENDPOINT env var, then\n                          saved config\n  --pretty                Indent JSON for human readability (default: false)\n  -h, --help              display help for command\n",
+          "availability": "managed-sandbox-disabled"
+        },
+        {
           "name": "versions",
           "summary": "List the saved versions of an app",
           "description": "List the saved versions of an app, newest first: version number, description (commit subject or chat summary), time and author.\nUse it to pick a target for `teable app rollback`.",
@@ -779,7 +971,7 @@
           "availability": "managed-sandbox-disabled"
         }
       ],
-      "help": "Usage: teable app [options] [command]\n\napp operations (list, get-code, create, update, delete, publish, status, unpublish, login-config,\nai-docs, ai-enable, init, clone, pull, push, schema, signin, versions, rollback)\n\nOptions:\n  -h, --help              display help for command\n\nCommands:\n  list [options]          Get all apps in the project\n  get-code [options]      Download app source code as a local read-only context snapshot\n  create [options]        Create or update an app with AI\n  update [options]        Create or update an app with AI\n  delete [options]        Delete an app\n  publish [options]       Publish an app. Returns success/failed when final; if it returns\n                          deploying, poll app status until success/failed\n  status [options]        Check app publish status after publish returns deploying\n  unpublish [options]     Unpublish an app\n  login-config [options]  Configure login/authentication for an app\n  ai-docs [options]       How the app calls AI through Teable proxy (usage + available model keys)\n  ai-enable [options]     Enable AI access for an app (provisions the AI proxy key)\n  init [options]          Create an app and check out its repository locally for development with\n                          external tools\n  clone [options]         Clone an app repository locally for development with external tools\n  pull [options]          Update a local app checkout: fast-forward the repository and refresh\n                          instructions, env and table context\n  push [options]          Push a local app checkout to Teable and record it as a new app version\n  schema [options]        Refresh a local app checkout's table schema files (schema/*.json,\n                          teable.md) and list what changed\n  signin [options]        Sign the locally running app in as you (or one of its users) with a\n                          one-time link\n  versions [options]      List the saved versions of an app\n  rollback [options]      Restore an earlier app version as a new version\n  help [command]          display help for command\n\nExamples:\n  teable app list\n  teable app get-code --app-id appXXXX\n  teable app init --name \"Inventory\" --dir ./inventory     # new app, local checkout\n  teable app clone --app-id appXXXX                         # existing app, local checkout\n  teable app pull                                           # inside a checkout\n  teable app push -m \"Add stock count page\"                 # inside a checkout\n  teable app schema                                         # refresh schema/*.json after table changes\n  teable app signin                                         # open the local app signed in as you\n  teable app versions --app-id appXXXX\n  teable app rollback --app-id appXXXX --to 3\n  teable app publish --app-id appXXXX --wait\n  teable app create --prompt \"A task tracker with status board\"\n  teable app update --app-id appXXXX --prompt \"Add a dark mode toggle\"\n  teable app delete --app-id appXXXX\n  teable app publish --app-id appXXXX\n  teable app status --app-id appXXXX\n  teable app unpublish --app-id appXXXX\n  teable app login-config --app-id appXXXX --login-config '{\"enabled\":true,\"userTableId\":\"tblXXX\",\"emailFieldId\":\"fldXXX\",\"providers\":[{\"type\":\"email-otp\"}]}'\n  teable app ai-docs\n  teable app ai-enable --app-id appXXXX\n"
+      "help": "Usage: teable app [options] [command]\n\napp operations (list, get-code, create, update, delete, publish, status, unpublish, login-config,\nai-docs, ai-enable, init, clone, pull, push, schema, signin, versions, rollback, stripe-setup,\nstripe-status, stripe-publish-live, version-usage, prune-versions)\n\nOptions:\n  -h, --help                     display help for command\n\nCommands:\n  list [options]                 Get all apps in the project\n  get-code [options]             Download app source code as a local read-only context snapshot\n  create [options]               Create or update an app with AI\n  update [options]               Create or update an app with AI\n  delete [options]               Delete an app\n  publish [options]              Publish an app. Returns success/failed when final; if it returns\n                                 deploying, poll app status until success/failed\n  status [options]               Check app publish status after publish returns deploying\n  unpublish [options]            Unpublish an app\n  login-config [options]         Configure login/authentication for an app\n  ai-docs [options]              How the app calls AI through Teable proxy (usage + available model\n                                 keys)\n  ai-enable [options]            Enable AI access for an app (provisions the AI proxy key)\n  init [options]                 Create an app and check out its repository locally for development\n                                 with external tools\n  clone [options]                Clone an app repository locally for development with external tools\n  pull [options]                 Update a local app checkout: fast-forward the repository and\n                                 refresh instructions, env and table context\n  push [options]                 Push a local app checkout to Teable and record it as a new app\n                                 version\n  schema [options]               Refresh a local app checkout's table schema files (schema/*.json,\n                                 teable.md) and list what changed\n  signin [options]               Sign the locally running app in as you (or one of its users) with a\n                                 one-time link\n  versions [options]             List the saved versions of an app\n  rollback [options]             Restore an earlier app version as a new version\n  stripe-setup [options]         Set up Stripe for preview payments. Does not enable real payments\n  stripe-status [options]        Get payment readiness, deployed mode, and the next required action\n  stripe-publish-live [options]  Enable real payments and publish the current app. Requires\n                                 completed Stripe setup\n  version-usage [options]        Show where an app's version history takes repository space\n  prune-versions [options]       Delete old app versions to free repository space\n  help [command]                 display help for command\n\nExamples:\n  teable app list\n  teable app get-code --app-id appXXXX\n  teable app init --name \"Inventory\" --dir ./inventory     # new app, local checkout\n  teable app clone --app-id appXXXX                         # existing app, local checkout\n  teable app pull                                           # inside a checkout\n  teable app push -m \"Add stock count page\"                 # inside a checkout\n  teable app schema                                         # refresh schema/*.json after table changes\n  teable app signin                                         # open the local app signed in as you\n  teable app versions --app-id appXXXX\n  teable app rollback --app-id appXXXX --to 3\n  teable app version-usage --app-id appXXXX\n  teable app prune-versions --app-id appXXXX --keep-from 96\n  teable app publish --app-id appXXXX --wait\n  teable app create --prompt \"A task tracker with status board\"\n  teable app update --app-id appXXXX --prompt \"Add a dark mode toggle\"\n  teable app delete --app-id appXXXX\n  teable app publish --app-id appXXXX\n  teable app status --app-id appXXXX\n  teable app unpublish --app-id appXXXX\n  teable app login-config --app-id appXXXX --login-config '{\"enabled\":true,\"userTableId\":\"tblXXX\",\"emailFieldId\":\"fldXXX\",\"providers\":[{\"type\":\"email-otp\"}]}'\n  teable app ai-docs\n  teable app ai-enable --app-id appXXXX\n  teable app stripe-setup --app-id appXXXX --country US\n  teable app stripe-status --app-id appXXXX\n  teable app stripe-publish-live --app-id appXXXX\n"
     },
     {
       "name": "artifact",
@@ -2332,6 +2524,10 @@
               "description": "Overwrite an existing VCS workspace in the target directory"
             },
             {
+              "flags": "--from-backup <dir>",
+              "description": "Restore a promotion working copy from a durable logical backup directory"
+            },
+            {
               "flags": "--from-snapshot <file>",
               "description": "Initialize from a complete immutable VCS checkout response"
             },
@@ -2372,7 +2568,7 @@
               "description": "Local VCS working directory"
             }
           ],
-          "help": "Usage: teable db clone [options] [baseId] [targetDir]\n\nClone a Teable base into a local binary PGlite database (.teable/vcs/pglite)\n\nArguments:\n  baseId                             Base ID (bseXXXX); optional if provided via --base-id or\n                                     TEABLE_BASE_ID\n  targetDir                          Target local directory (defaults to --dir or current directory)\n\nOptions:\n  -b, --base-id <baseId>             Base ID (bseXXXX); defaults to TEABLE_BASE_ID or linked project\n                                     config\n  --at <revision>                    Check out a historical revision as a read-only local database\n  --from-snapshot <file>             Initialize from a complete immutable VCS checkout response\n  --adopt-existing                   Enroll a compatible clean PGlite clone without replacing it\n  --tables <csv>                     Comma-separated list of table IDs for sparse clone\n  --headless-url <url>               Headless runtime URL to hydrate on clone instead of local\n                                     PGlite\n  --multi-value-strategy <strategy>  Default multi-value merge strategy (strict | set)\n  --schema-only                      Clone table schemas and views without downloading records\n  --force                            Overwrite an existing VCS workspace in the target directory\n  -d, --dir <dir>                    Local VCS working directory\n  --endpoint <url>                   Teable instance URL override (overrides TEABLE_ENDPOINT /\n                                     TEABLE_URL)\n  --token <token>                    Teable API token override (overrides TEABLE_TOKEN / TEABLE_PAT)\n  --json                             Output structured JSON\n  --pretty                           Pretty-print JSON output\n  -h, --help                         display help for command\n"
+          "help": "Usage: teable db clone [options] [baseId] [targetDir]\n\nClone a Teable base into a local binary PGlite database (.teable/vcs/pglite)\n\nArguments:\n  baseId                             Base ID (bseXXXX); optional if provided via --base-id or\n                                     TEABLE_BASE_ID\n  targetDir                          Target local directory (defaults to --dir or current directory)\n\nOptions:\n  -b, --base-id <baseId>             Base ID (bseXXXX); defaults to TEABLE_BASE_ID or linked project\n                                     config\n  --at <revision>                    Check out a historical revision as a read-only local database\n  --from-snapshot <file>             Initialize from a complete immutable VCS checkout response\n  --from-backup <dir>                Restore a promotion working copy from a durable logical backup\n                                     directory\n  --adopt-existing                   Enroll a compatible clean PGlite clone without replacing it\n  --tables <csv>                     Comma-separated list of table IDs for sparse clone\n  --headless-url <url>               Headless runtime URL to hydrate on clone instead of local\n                                     PGlite\n  --multi-value-strategy <strategy>  Default multi-value merge strategy (strict | set)\n  --schema-only                      Clone table schemas and views without downloading records\n  --force                            Overwrite an existing VCS workspace in the target directory\n  -d, --dir <dir>                    Local VCS working directory\n  --endpoint <url>                   Teable instance URL override (overrides TEABLE_ENDPOINT /\n                                     TEABLE_URL)\n  --token <token>                    Teable API token override (overrides TEABLE_TOKEN / TEABLE_PAT)\n  --json                             Output structured JSON\n  --pretty                           Pretty-print JSON output\n  -h, --help                         display help for command\n"
         },
         {
           "name": "conflicts",
@@ -2703,6 +2899,575 @@
         }
       ],
       "help": "Usage: teable db [options] [command]\n\ndb operations (clone, status, diff, rollback, pull, conflicts, resolve, push, serve)\n\nOptions:\n  -h, --help                            display help for command\n\nCommands:\n  clone [options] [baseId] [targetDir]  Clone a Teable base into a local binary PGlite database\n                                        (.teable/vcs/pglite)\n  status [options]                      Show local PGlite working database status, pending changes,\n                                        and conflicts\n  diff [options]                        Diff the local working database or compare two remote\n                                        revisions with --from and --to\n  rollback [options]                    Preview a rollback or confirm the preview to create a new\n                                        remote revision\n  pull [options]                        Fetch upstream changes and run local 3-way merge\n  conflicts [options]                   List unresolved merge conflicts recorded in\n                                        .teable/vcs/conflicts.json\n  resolve [options]                     Resolve one or all unresolved merge conflicts\n  push [options]                        Push local working database changes upstream with CAS\n                                        revision protection\n  serve [options]                       Serve the local cloned VCS PGlite database over HTTP\n  help [command]                        display help for command\n\nExamples:\n  teable db clone bseXXXX ./my-base\n  teable db status --dir ./my-base --remote\n  teable db diff --dir ./my-base\n  teable db clone bseXXXX ./history --at r1\n  teable db diff --dir ./my-base --from r1 --to r3\n  teable db rollback --dir ./my-base --to r1\n  teable db pull --dir ./my-base\n  teable db conflicts --dir ./my-base\n  teable db resolve --dir ./my-base --id <conflictId> --ours\n  teable db push --dir ./my-base -m \"Update table records\"\n  teable db serve --dir ./my-base --port 4231\n"
+    },
+    {
+      "name": "domain",
+      "description": "domain operations (check, story, plan, apply, generate, sync, verify, introspect, pull, call)",
+      "subcommands": [
+        {
+          "name": "apply",
+          "summary": "Provision/evolve Teable tables, relations, views, computed fields and seeds from Effect Domain",
+          "arguments": [
+            {
+              "name": "path",
+              "description": "Path to domain file or directory (auto-discovers teable.domain.ts, domain.ts, domain/model.ts, domain/index.ts, or domain/)"
+            }
+          ],
+          "options": [
+            {
+              "flags": "--allow-breaking",
+              "description": "Allow destructive field/table deletions during Day-2 evolve",
+              "default": false
+            },
+            {
+              "flags": "--app-id <appId>",
+              "description": "Target App ID to sync AuthN loginConfig (or TEABLE_APP_ID env)"
+            },
+            {
+              "flags": "--base-name <name>",
+              "description": "Name for created project when using --space-id"
+            },
+            {
+              "flags": "--endpoint <endpoint>",
+              "description": "Teable API server base URL; falls back to TEABLE_ENDPOINT env var, then saved config"
+            },
+            {
+              "flags": "--mount <Entity=bseId:tblId>",
+              "description": "Mount an external entity from another base (repeatable)",
+              "default": []
+            },
+            {
+              "flags": "--on-delete <policy>",
+              "description": "Policy for removed entities during evolve: destroy or retain",
+              "default": "destroy"
+            },
+            {
+              "flags": "--pretty",
+              "description": "Indent JSON for human readability",
+              "default": false
+            },
+            {
+              "flags": "--prune-authority",
+              "description": "Delete unmanaged Authority Matrix roles absent from domain definition",
+              "default": false
+            },
+            {
+              "flags": "--reseed",
+              "description": "Re-insert seed rows even if already seeded",
+              "default": false
+            },
+            {
+              "flags": "--skip-auth",
+              "description": "Skip syncing remote App loginConfig even when domain defines Auth",
+              "default": false
+            },
+            {
+              "flags": "--skip-authority",
+              "description": "Skip syncing Authority Matrix roles even when defined in domain",
+              "default": false
+            },
+            {
+              "flags": "--skip-dashboards",
+              "description": "Skip syncing native Dashboards even when defined in domain",
+              "default": false
+            },
+            {
+              "flags": "--skip-folders",
+              "description": "Skip syncing Base Folders even when defined in domain",
+              "default": false
+            },
+            {
+              "flags": "--skip-preflight",
+              "description": "Skip declarative Secrets & Integrations preflight checks",
+              "default": false
+            },
+            {
+              "flags": "--skip-query-library",
+              "description": "Skip syncing Query Library assets even when defined in domain",
+              "default": false
+            },
+            {
+              "flags": "--skip-routines",
+              "description": "Skip syncing remote routines even when defined in domain",
+              "default": false
+            },
+            {
+              "flags": "--skip-seed",
+              "description": "Provision schema without inserting seed rows",
+              "default": false
+            },
+            {
+              "flags": "--skip-workflows",
+              "description": "Skip syncing remote workflows even when defined in domain",
+              "default": false
+            },
+            {
+              "flags": "--space-id <spaceId>",
+              "description": "Space ID to create a new project in when --base-id is omitted"
+            },
+            {
+              "flags": "--token <token>",
+              "description": "Personal access token; falls back to TEABLE_TOKEN env var"
+            },
+            {
+              "flags": "-b, --base-id <baseId>",
+              "description": "Target project ID (e.g. bseXXXX)"
+            },
+            {
+              "flags": "-o, --out <dir>",
+              "description": "Output directory for teable bindings/manifests",
+              "default": "."
+            }
+          ],
+          "help": "Usage: teable domain apply [options] [path]\n\nArguments:\n  path                          Path to domain file or directory (auto-discovers teable.domain.ts,\n                                domain.ts, domain/model.ts, domain/index.ts, or domain/)\n\nOptions:\n  -b, --base-id <baseId>        Target project ID (e.g. bseXXXX)\n  --space-id <spaceId>          Space ID to create a new project in when --base-id is omitted\n  --base-name <name>            Name for created project when using --space-id\n  --app-id <appId>              Target App ID to sync AuthN loginConfig (or TEABLE_APP_ID env)\n  -o, --out <dir>               Output directory for teable bindings/manifests (default: \".\")\n  --skip-seed                   Provision schema without inserting seed rows (default: false)\n  --skip-auth                   Skip syncing remote App loginConfig even when domain defines Auth\n                                (default: false)\n  --skip-workflows              Skip syncing remote workflows even when defined in domain (default:\n                                false)\n  --skip-routines               Skip syncing remote routines even when defined in domain (default:\n                                false)\n  --skip-query-library          Skip syncing Query Library assets even when defined in domain\n                                (default: false)\n  --skip-folders                Skip syncing Base Folders even when defined in domain (default:\n                                false)\n  --skip-dashboards             Skip syncing native Dashboards even when defined in domain (default:\n                                false)\n  --skip-preflight              Skip declarative Secrets & Integrations preflight checks (default:\n                                false)\n  --skip-authority              Skip syncing Authority Matrix roles even when defined in domain\n                                (default: false)\n  --prune-authority             Delete unmanaged Authority Matrix roles absent from domain\n                                definition (default: false)\n  --mount <Entity=bseId:tblId>  Mount an external entity from another base (repeatable) (default:\n                                [])\n  --reseed                      Re-insert seed rows even if already seeded (default: false)\n  --allow-breaking              Allow destructive field/table deletions during Day-2 evolve\n                                (default: false)\n  --on-delete <policy>          Policy for removed entities during evolve: destroy or retain\n                                (default: \"destroy\")\n  --token <token>               Personal access token; falls back to TEABLE_TOKEN env var\n  --endpoint <endpoint>         Teable API server base URL; falls back to TEABLE_ENDPOINT env var,\n                                then saved config\n  --pretty                      Indent JSON for human readability (default: false)\n  -h, --help                    display help for command\n"
+        },
+        {
+          "name": "call",
+          "summary": "Execute a typed query or command from teable/domain.tools.json against a live Teable project",
+          "arguments": [
+            {
+              "name": "op",
+              "required": true,
+              "description": "Domain query or command name (operationName or full tool name)"
+            }
+          ],
+          "options": [
+            {
+              "flags": "--endpoint <endpoint>",
+              "description": "Teable API server base URL; falls back to TEABLE_ENDPOINT env var, then saved config"
+            },
+            {
+              "flags": "--input <json>",
+              "description": "JSON object of operation input parameters",
+              "default": "{}"
+            },
+            {
+              "flags": "--pretty",
+              "description": "Indent JSON for human readability",
+              "default": false
+            },
+            {
+              "flags": "--token <token>",
+              "description": "Personal access token; falls back to TEABLE_TOKEN env var"
+            },
+            {
+              "flags": "-b, --base-id <baseId>",
+              "description": "Optional project ID override (e.g. bseXXXX)"
+            },
+            {
+              "flags": "-o, --out <dir>",
+              "description": "Directory containing teable/domain.tools.json",
+              "default": "."
+            }
+          ],
+          "help": "Usage: teable domain call [options] <op>\n\nArguments:\n  op                      Domain query or command name (operationName or full tool name)\n\nOptions:\n  --input <json>          JSON object of operation input parameters (default: \"{}\")\n  -o, --out <dir>         Directory containing teable/domain.tools.json (default: \".\")\n  -b, --base-id <baseId>  Optional project ID override (e.g. bseXXXX)\n  --token <token>         Personal access token; falls back to TEABLE_TOKEN env var\n  --endpoint <endpoint>   Teable API server base URL; falls back to TEABLE_ENDPOINT env var, then\n                          saved config\n  --pretty                Indent JSON for human readability (default: false)\n  -h, --help              display help for command\n"
+        },
+        {
+          "name": "check",
+          "summary": "Compile, lint, and validate an Effect Domain model + stories offline",
+          "arguments": [
+            {
+              "name": "path",
+              "description": "Path to domain file or directory (auto-discovers teable.domain.ts, domain.ts, domain/model.ts, domain/index.ts, or domain/)"
+            }
+          ],
+          "options": [
+            {
+              "flags": "--pretty",
+              "description": "Indent JSON for human readability",
+              "default": false
+            },
+            {
+              "flags": "-o, --out <dir>",
+              "description": "Optional workspace root directory (accepted for parity with sync/story/generate)"
+            }
+          ],
+          "help": "Usage: teable domain check [options] [path]\n\nArguments:\n  path             Path to domain file or directory (auto-discovers teable.domain.ts, domain.ts,\n                   domain/model.ts, domain/index.ts, or domain/)\n\nOptions:\n  -o, --out <dir>  Optional workspace root directory (accepted for parity with sync/story/generate)\n  --pretty         Indent JSON for human readability (default: false)\n  -h, --help       display help for command\n"
+        },
+        {
+          "name": "generate",
+          "summary": "Generate typed Next.js or TanStack remote bridge, queries and server actions from Effect Domain",
+          "arguments": [
+            {
+              "name": "path",
+              "description": "Path to domain file or directory (auto-discovers teable.domain.ts, domain.ts, domain/model.ts, domain/index.ts, or domain/)"
+            }
+          ],
+          "options": [
+            {
+              "flags": "--bindings <file>",
+              "description": "Path to domain.bindings.json"
+            },
+            {
+              "flags": "--no-page-stubs",
+              "description": "Skip emitting route page stubs even when pages are declared"
+            },
+            {
+              "flags": "--pretty",
+              "description": "Indent JSON for human readability",
+              "default": false
+            },
+            {
+              "flags": "--with-page-stubs",
+              "description": "Also emit route page stubs (enabled by default when pages are declared)",
+              "default": false
+            },
+            {
+              "flags": "-o, --out <dir>",
+              "description": "Output directory",
+              "default": "."
+            },
+            {
+              "flags": "-t, --target <target>",
+              "description": "Target framework (nextjs or standalone; defaults to nextjs)"
+            }
+          ],
+          "help": "Usage: teable domain generate [options] [path]\n\nArguments:\n  path                   Path to domain file or directory (auto-discovers teable.domain.ts,\n                         domain.ts, domain/model.ts, domain/index.ts, or domain/)\n\nOptions:\n  -t, --target <target>  Target framework (nextjs or standalone; defaults to nextjs)\n  --bindings <file>      Path to domain.bindings.json\n  -o, --out <dir>        Output directory (default: \".\")\n  --with-page-stubs      Also emit route page stubs (enabled by default when pages are declared)\n                         (default: false)\n  --no-page-stubs        Skip emitting route page stubs even when pages are declared\n  --pretty               Indent JSON for human readability (default: false)\n  -h, --help             display help for command\n"
+        },
+        {
+          "name": "introspect",
+          "summary": "Introspect a live Teable project into a declarative domain.ts source file",
+          "options": [
+            {
+              "flags": "--endpoint <endpoint>",
+              "description": "Teable API server base URL; falls back to TEABLE_ENDPOINT env var, then saved config"
+            },
+            {
+              "flags": "--model-name <name>",
+              "description": "Optional model name override for generated Teable.Model"
+            },
+            {
+              "flags": "--pretty",
+              "description": "Indent JSON for human readability",
+              "default": false
+            },
+            {
+              "flags": "--token <token>",
+              "description": "Personal access token; falls back to TEABLE_TOKEN env var"
+            },
+            {
+              "flags": "-b, --base-id <baseId>",
+              "description": "Target project ID (e.g. bseXXXX)"
+            },
+            {
+              "flags": "-o, --out <file>",
+              "description": "Output path for generated domain.ts file"
+            }
+          ],
+          "help": "Usage: teable domain introspect [options]\n\nOptions:\n  -b, --base-id <baseId>  Target project ID (e.g. bseXXXX)\n  -o, --out <file>        Output path for generated domain.ts file\n  --model-name <name>     Optional model name override for generated Teable.Model\n  --token <token>         Personal access token; falls back to TEABLE_TOKEN env var\n  --endpoint <endpoint>   Teable API server base URL; falls back to TEABLE_ENDPOINT env var, then\n                          saved config\n  --pretty                Indent JSON for human readability (default: false)\n  -h, --help              display help for command\n"
+        },
+        {
+          "name": "plan",
+          "summary": "Diff a compiled Effect Domain model against domain.bindings.json",
+          "arguments": [
+            {
+              "name": "path",
+              "description": "Path to domain file or directory (auto-discovers teable.domain.ts, domain.ts, domain/model.ts, domain/index.ts, or domain/)"
+            }
+          ],
+          "options": [
+            {
+              "flags": "--bindings <file>",
+              "description": "Previous domain.bindings.json path",
+              "default": "teable/domain.bindings.json"
+            },
+            {
+              "flags": "--endpoint <endpoint>",
+              "description": "Teable API server base URL; falls back to TEABLE_ENDPOINT env var, then saved config"
+            },
+            {
+              "flags": "--mount <Entity=bseId:tblId>",
+              "description": "Mount an external entity from another base (repeatable)",
+              "default": []
+            },
+            {
+              "flags": "--on-delete <policy>",
+              "description": "Policy for removed entities during evolve: destroy or retain",
+              "default": "destroy"
+            },
+            {
+              "flags": "--pretty",
+              "description": "Indent JSON for human readability",
+              "default": false
+            },
+            {
+              "flags": "--token <token>",
+              "description": "Personal access token; falls back to TEABLE_TOKEN env var"
+            },
+            {
+              "flags": "-b, --base-id <baseId>",
+              "description": "Target project ID (e.g. bseXXXX)"
+            }
+          ],
+          "help": "Usage: teable domain plan [options] [path]\n\nArguments:\n  path                          Path to domain file or directory (auto-discovers teable.domain.ts,\n                                domain.ts, domain/model.ts, domain/index.ts, or domain/)\n\nOptions:\n  -b, --base-id <baseId>        Target project ID (e.g. bseXXXX)\n  --bindings <file>             Previous domain.bindings.json path (default:\n                                \"teable/domain.bindings.json\")\n  --mount <Entity=bseId:tblId>  Mount an external entity from another base (repeatable) (default:\n                                [])\n  --on-delete <policy>          Policy for removed entities during evolve: destroy or retain\n                                (default: \"destroy\")\n  --token <token>               Personal access token; falls back to TEABLE_TOKEN env var\n  --endpoint <endpoint>         Teable API server base URL; falls back to TEABLE_ENDPOINT env var,\n                                then saved config\n  --pretty                      Indent JSON for human readability (default: false)\n  -h, --help                    display help for command\n"
+        },
+        {
+          "name": "pull",
+          "summary": "Inspect bidirectional schema drift between live Teable tables and domain.ts, optionally adopting UI changes",
+          "arguments": [
+            {
+              "name": "path",
+              "description": "Path to domain file or directory (auto-discovers teable.domain.ts, domain.ts, domain/model.ts, domain/index.ts, or domain/)"
+            }
+          ],
+          "options": [
+            {
+              "flags": "--adopt",
+              "description": "Adopt safe UI changes and conflicts directly into domain.ts",
+              "default": false
+            },
+            {
+              "flags": "--endpoint <endpoint>",
+              "description": "Teable API server base URL; falls back to TEABLE_ENDPOINT env var, then saved config"
+            },
+            {
+              "flags": "--on-delete <policy>",
+              "description": "Policy for removed entities during reconciliation: destroy or retain",
+              "default": "destroy"
+            },
+            {
+              "flags": "--pretty",
+              "description": "Indent JSON for human readability",
+              "default": false
+            },
+            {
+              "flags": "--token <token>",
+              "description": "Personal access token; falls back to TEABLE_TOKEN env var"
+            },
+            {
+              "flags": "-b, --base-id <baseId>",
+              "description": "Target project ID (e.g. bseXXXX)"
+            },
+            {
+              "flags": "-o, --out <dir>",
+              "description": "Directory containing domain.ts and teable/domain.bindings.json",
+              "default": "."
+            }
+          ],
+          "help": "Usage: teable domain pull [options] [path]\n\nArguments:\n  path                    Path to domain file or directory (auto-discovers teable.domain.ts,\n                          domain.ts, domain/model.ts, domain/index.ts, or domain/)\n\nOptions:\n  -b, --base-id <baseId>  Target project ID (e.g. bseXXXX)\n  -o, --out <dir>         Directory containing domain.ts and teable/domain.bindings.json (default:\n                          \".\")\n  --adopt                 Adopt safe UI changes and conflicts directly into domain.ts (default:\n                          false)\n  --on-delete <policy>    Policy for removed entities during reconciliation: destroy or retain\n                          (default: \"destroy\")\n  --token <token>         Personal access token; falls back to TEABLE_TOKEN env var\n  --endpoint <endpoint>   Teable API server base URL; falls back to TEABLE_ENDPOINT env var, then\n                          saved config\n  --pretty                Indent JSON for human readability (default: false)\n  -h, --help              display help for command\n"
+        },
+        {
+          "name": "story",
+          "summary": "Execute declarative User-Business Stories against memory or PGlite and emit acceptance reports",
+          "arguments": [
+            {
+              "name": "path",
+              "description": "Path to domain file or directory (auto-discovers teable.domain.ts, domain.ts, domain/model.ts, domain/index.ts, or domain/)"
+            }
+          ],
+          "options": [
+            {
+              "flags": "--markdown",
+              "description": "Print STORIES.md markdown instead of JSON output",
+              "default": false
+            },
+            {
+              "flags": "--mode <mode>",
+              "description": "Execution mode: memory or pglite",
+              "default": "memory"
+            },
+            {
+              "flags": "--pglite-dir <dir>",
+              "description": "Optional persistent PGlite directory when --mode pglite is used"
+            },
+            {
+              "flags": "--pretty",
+              "description": "Indent JSON for human readability",
+              "default": false
+            },
+            {
+              "flags": "--report [file]",
+              "description": "Write STORIES.md & stories.report.json (or write to a custom file path)"
+            },
+            {
+              "flags": "-o, --out <dir>",
+              "description": "Output directory for teable/STORIES.md and stories.report.json",
+              "default": "."
+            }
+          ],
+          "help": "Usage: teable domain story [options] [path]\n\nArguments:\n  path                Path to domain file or directory (auto-discovers teable.domain.ts, domain.ts,\n                      domain/model.ts, domain/index.ts, or domain/)\n\nOptions:\n  --mode <mode>       Execution mode: memory or pglite (default: \"memory\")\n  --pglite-dir <dir>  Optional persistent PGlite directory when --mode pglite is used\n  -o, --out <dir>     Output directory for teable/STORIES.md and stories.report.json (default: \".\")\n  --report [file]     Write STORIES.md & stories.report.json (or write to a custom file path)\n  --markdown          Print STORIES.md markdown instead of JSON output (default: false)\n  --pretty            Indent JSON for human readability (default: false)\n  -h, --help          display help for command\n"
+        },
+        {
+          "name": "sync",
+          "summary": "Typecheck, compile, verify stories, provision/evolve schema, seed idempotently, and generate target code",
+          "arguments": [
+            {
+              "name": "path",
+              "description": "Path to domain file or directory (auto-discovers teable.domain.ts, domain.ts, domain/model.ts, domain/index.ts, or domain/)"
+            }
+          ],
+          "options": [
+            {
+              "flags": "--allow-breaking",
+              "description": "Allow destructive field/table deletions during Day-2 evolve",
+              "default": false
+            },
+            {
+              "flags": "--app-id <appId>",
+              "description": "Target App ID to sync AuthN loginConfig (or TEABLE_APP_ID env)"
+            },
+            {
+              "flags": "--base-name <name>",
+              "description": "Name for created project when using --space-id"
+            },
+            {
+              "flags": "--endpoint <endpoint>",
+              "description": "Teable API server base URL; falls back to TEABLE_ENDPOINT env var, then saved config"
+            },
+            {
+              "flags": "--mount <Entity=bseId:tblId>",
+              "description": "Mount an external entity from another base (repeatable)",
+              "default": []
+            },
+            {
+              "flags": "--no-page-stubs",
+              "description": "Skip emitting route page stubs even when pages are declared"
+            },
+            {
+              "flags": "--on-delete <policy>",
+              "description": "Policy for removed entities during evolve: destroy or retain",
+              "default": "destroy"
+            },
+            {
+              "flags": "--pretty",
+              "description": "Indent JSON for human readability",
+              "default": false
+            },
+            {
+              "flags": "--prune-authority",
+              "description": "Delete unmanaged Authority Matrix roles absent from domain definition",
+              "default": false
+            },
+            {
+              "flags": "--reseed",
+              "description": "Re-insert seed rows even if already seeded",
+              "default": false
+            },
+            {
+              "flags": "--schema-only",
+              "description": "Provision schema & seeds and write only teable/domain.bindings.json (skip target codegen)",
+              "default": false
+            },
+            {
+              "flags": "--skip-auth",
+              "description": "Skip syncing remote App loginConfig even when domain defines Auth",
+              "default": false
+            },
+            {
+              "flags": "--skip-authority",
+              "description": "Skip syncing Authority Matrix roles even when defined in domain",
+              "default": false
+            },
+            {
+              "flags": "--skip-dashboards",
+              "description": "Skip syncing native Dashboards even when defined in domain",
+              "default": false
+            },
+            {
+              "flags": "--skip-folders",
+              "description": "Skip syncing Base Folders even when defined in domain",
+              "default": false
+            },
+            {
+              "flags": "--skip-preflight",
+              "description": "Skip declarative Secrets & Integrations preflight checks",
+              "default": false
+            },
+            {
+              "flags": "--skip-query-library",
+              "description": "Skip syncing Query Library assets even when defined in domain",
+              "default": false
+            },
+            {
+              "flags": "--skip-routines",
+              "description": "Skip syncing remote routines even when defined in domain",
+              "default": false
+            },
+            {
+              "flags": "--skip-seed",
+              "description": "Provision schema without inserting seed rows",
+              "default": false
+            },
+            {
+              "flags": "--skip-workflows",
+              "description": "Skip syncing remote workflows even when defined in domain",
+              "default": false
+            },
+            {
+              "flags": "--space-id <spaceId>",
+              "description": "Space ID to create a new project in when --base-id is omitted"
+            },
+            {
+              "flags": "--token <token>",
+              "description": "Personal access token; falls back to TEABLE_TOKEN env var"
+            },
+            {
+              "flags": "--with-page-stubs",
+              "description": "Also emit route page stubs (enabled by default when pages are declared)",
+              "default": false
+            },
+            {
+              "flags": "-b, --base-id <baseId>",
+              "description": "Target project ID (e.g. bseXXXX)"
+            },
+            {
+              "flags": "-o, --out <dir>",
+              "description": "Output directory for teable bindings/manifests and target files",
+              "default": "."
+            },
+            {
+              "flags": "-t, --target <target>",
+              "description": "Target framework (nextjs or standalone; defaults to nextjs)"
+            }
+          ],
+          "help": "Usage: teable domain sync [options] [path]\n\nArguments:\n  path                          Path to domain file or directory (auto-discovers teable.domain.ts,\n                                domain.ts, domain/model.ts, domain/index.ts, or domain/)\n\nOptions:\n  -b, --base-id <baseId>        Target project ID (e.g. bseXXXX)\n  --space-id <spaceId>          Space ID to create a new project in when --base-id is omitted\n  --base-name <name>            Name for created project when using --space-id\n  --app-id <appId>              Target App ID to sync AuthN loginConfig (or TEABLE_APP_ID env)\n  -o, --out <dir>               Output directory for teable bindings/manifests and target files\n                                (default: \".\")\n  -t, --target <target>         Target framework (nextjs or standalone; defaults to nextjs)\n  --skip-seed                   Provision schema without inserting seed rows (default: false)\n  --skip-auth                   Skip syncing remote App loginConfig even when domain defines Auth\n                                (default: false)\n  --skip-workflows              Skip syncing remote workflows even when defined in domain (default:\n                                false)\n  --skip-routines               Skip syncing remote routines even when defined in domain (default:\n                                false)\n  --skip-query-library          Skip syncing Query Library assets even when defined in domain\n                                (default: false)\n  --skip-folders                Skip syncing Base Folders even when defined in domain (default:\n                                false)\n  --skip-dashboards             Skip syncing native Dashboards even when defined in domain (default:\n                                false)\n  --skip-preflight              Skip declarative Secrets & Integrations preflight checks (default:\n                                false)\n  --skip-authority              Skip syncing Authority Matrix roles even when defined in domain\n                                (default: false)\n  --prune-authority             Delete unmanaged Authority Matrix roles absent from domain\n                                definition (default: false)\n  --mount <Entity=bseId:tblId>  Mount an external entity from another base (repeatable) (default:\n                                [])\n  --reseed                      Re-insert seed rows even if already seeded (default: false)\n  --allow-breaking              Allow destructive field/table deletions during Day-2 evolve\n                                (default: false)\n  --on-delete <policy>          Policy for removed entities during evolve: destroy or retain\n                                (default: \"destroy\")\n  --with-page-stubs             Also emit route page stubs (enabled by default when pages are\n                                declared) (default: false)\n  --no-page-stubs               Skip emitting route page stubs even when pages are declared\n  --schema-only                 Provision schema & seeds and write only teable/domain.bindings.json\n                                (skip target codegen) (default: false)\n  --token <token>               Personal access token; falls back to TEABLE_TOKEN env var\n  --endpoint <endpoint>         Teable API server base URL; falls back to TEABLE_ENDPOINT env var,\n                                then saved config\n  --pretty                      Indent JSON for human readability (default: false)\n  -h, --help                    display help for command\n"
+        },
+        {
+          "name": "verify",
+          "summary": "Verify live bound tables for field errors, Kanban stackFieldId, and parameter-optional queries",
+          "arguments": [
+            {
+              "name": "path",
+              "description": "Path to domain file or directory (auto-discovers teable.domain.ts, domain.ts, domain/model.ts, domain/index.ts, or domain/)"
+            }
+          ],
+          "options": [
+            {
+              "flags": "--endpoint <endpoint>",
+              "description": "Teable API server base URL; falls back to TEABLE_ENDPOINT env var, then saved config"
+            },
+            {
+              "flags": "--live",
+              "description": "Verify bound tables, views, and queries against the live Teable API",
+              "default": true
+            },
+            {
+              "flags": "--no-live",
+              "description": "Skip live verification against the Teable API"
+            },
+            {
+              "flags": "--pretty",
+              "description": "Indent JSON for human readability",
+              "default": false
+            },
+            {
+              "flags": "--token <token>",
+              "description": "Personal access token; falls back to TEABLE_TOKEN env var"
+            },
+            {
+              "flags": "-b, --base-id <baseId>",
+              "description": "Target project ID (e.g. bseXXXX)"
+            },
+            {
+              "flags": "-o, --out <dir>",
+              "description": "Output directory containing teable bindings and queries",
+              "default": "."
+            }
+          ],
+          "help": "Usage: teable domain verify [options] [path]\n\nArguments:\n  path                    Path to domain file or directory (auto-discovers teable.domain.ts,\n                          domain.ts, domain/model.ts, domain/index.ts, or domain/)\n\nOptions:\n  -b, --base-id <baseId>  Target project ID (e.g. bseXXXX)\n  -o, --out <dir>         Output directory containing teable bindings and queries (default: \".\")\n  --live                  Verify bound tables, views, and queries against the live Teable API\n                          (default: true)\n  --no-live               Skip live verification against the Teable API\n  --token <token>         Personal access token; falls back to TEABLE_TOKEN env var\n  --endpoint <endpoint>   Teable API server base URL; falls back to TEABLE_ENDPOINT env var, then\n                          saved config\n  --pretty                Indent JSON for human readability (default: false)\n  -h, --help              display help for command\n"
+        }
+      ],
+      "help": "Usage: teable domain [options] [command]\n\ndomain operations (check, story, plan, apply, generate, sync, verify, introspect, pull, call)\n\nOptions:\n  -h, --help                 display help for command\n\nCommands:\n  check [options] [path]     Compile, lint, and validate an Effect Domain model + stories offline\n  story [options] [path]     Execute declarative User-Business Stories against memory or PGlite and\n                             emit acceptance reports\n  plan [options] [path]      Diff a compiled Effect Domain model against domain.bindings.json\n  apply [options] [path]     Provision/evolve Teable tables, relations, views, computed fields and\n                             seeds from Effect Domain\n  generate [options] [path]  Generate typed Next.js or TanStack remote bridge, queries and server\n                             actions from Effect Domain\n  sync [options] [path]      Typecheck, compile, verify stories, provision/evolve schema, seed\n                             idempotently, and generate target code\n  verify [options] [path]    Verify live bound tables for field errors, Kanban stackFieldId, and\n                             parameter-optional queries\n  introspect [options]       Introspect a live Teable project into a declarative domain.ts source\n                             file\n  pull [options] [path]      Inspect bidirectional schema drift between live Teable tables and\n                             domain.ts, optionally adopting UI changes\n  call [options] <op>        Execute a typed query or command from teable/domain.tools.json against\n                             a live Teable project\n  help [command]             display help for command\n\nExamples:\n  teable domain check\n  teable domain story --mode pglite --report\n  teable domain plan --bindings teable/domain.bindings.json\n  teable domain apply --out .\n  teable domain generate --target nextjs --bindings teable/domain.bindings.json --out .\n  teable domain sync --out .\n  teable domain verify --out .\n  teable domain introspect --base-id bseXXXX --out domain.ts\n  teable domain pull --base-id bseXXXX --out . --adopt\n  teable domain call listDeals --input '{\"stage\":\"Proposal\"}' --out .\n"
     },
     {
       "name": "env",
@@ -3457,6 +4222,12 @@
       "name": "get-doc",
       "summary": "Get documentation for a topic",
       "description": "Get comprehensive documentation for Teable features and configurations.\nUse this tool to understand configuration formats before creating or updating resources.\nFor updating all matching rows or choosing a record update mode, read \"record.bulk-update\".\nWorkflow:\n1. Identify the category needed (field, view, or record)\n2. Query the specific subtopic (e.g., \"field.formula\" or \"field.colors\")\n3. Use examples from documentation to construct correct configurations",
+      "arguments": [
+        {
+          "name": "topic",
+          "description": "Documentation topic in format \"category.subtopic\":\n\nField Configuration:\n- field.basic: Basic fields (text, number, date, checkbox, user, attachment, rating)\n- field.select: Select fields (single/multiple select with choices)\n- field.link: Link fields (relationships between tables)\n- field.formula: Formula fields (computed values with expressions)\n- field.lookup: Lookup fields (display values from linked records, includes conditional lookup)\n- field.rollup: Rollup fields (aggregate values from linked records, includes conditional rollup)\n- field.ai: AI-enhanced fields (extraction, classification, etc.)\n- field.formatting: Number and datetime formatting options\n- field.show-as: Visual representation options (progress bars, rings, charts, clickable links)\n- field.colors: Available color options for fields\n\nView Configuration:\n- view.filter: Filter records by conditions\n- view.sort: Sort records by field values\n- view.group: Group records into collapsible sections\n- view.column: Configure visible columns and widths\n\nRecord Data:\n- record.bulk-update: update-records and delete-records condition vs fixed-ID modes, examples, counts and permission safeguards\n- record.value-format: Exact format for field values when creating/updating records without typecasting\n\nAutomation:\n- automation.trigger: Trigger types and configuration (recordCreated, recordUpdated, recordMatchesConditions, formSubmitted, scheduledTime, buttonClick, webhook)\n- automation.send-email: SendEmail action configuration with system or custom SMTP\n- automation.api: Teable REST API reference for scripts (records, fields, filters)\n- automation.ai: Call AI from a script (prompt, attachments, structured output)\n\nConnected-app event triggers:\n- connector.event: connectorEvent trigger - start a workflow on an event of a connected app\n\nExternal Integrations (for automation scripts):\n- integration.slack: Slack API - send messages, notifications, interact with channels and users\n\nScrape:\n- scrape.guide: Find, price and run third-party data endpoints (social platforms, e-commerce, company and people data, search)\n\nApp Builder:\n- app.ai: How the app calls AI models through the Teable proxy (env vars, server-side usage, available model keys)\n\nReference:\n- reference.url: Teable resource URL patterns and ID prefixes — parse a pasted link into its resource type and IDs, or generate a link to a table/record/automation/app/dashboard"
+        }
+      ],
       "options": [
         {
           "flags": "--endpoint <endpoint>",
@@ -3477,16 +4248,14 @@
         },
         {
           "flags": "--topic <topic>",
-          "description": "Documentation topic in format \"category.subtopic\":\n\nField Configuration:\n- field.basic: Basic fields (text, number, date, checkbox, user, attachment, rating)\n- field.select: Select fields (single/multiple select with choices)\n- field.link: Link fields (relationships between tables)\n- field.formula: Formula fields (computed values with expressions)\n- field.lookup: Lookup fields (display values from linked records, includes conditional lookup)\n- field.rollup: Rollup fields (aggregate values from linked records, includes conditional rollup)\n- field.ai: AI-enhanced fields (extraction, classification, etc.)\n- field.formatting: Number and datetime formatting options\n- field.show-as: Visual representation options (progress bars, rings, charts, clickable links)\n- field.colors: Available color options for fields\n\nView Configuration:\n- view.filter: Filter records by conditions\n- view.sort: Sort records by field values\n- view.group: Group records into collapsible sections\n- view.column: Configure visible columns and widths\n\nRecord Data:\n- record.bulk-update: update-records and delete-records condition vs fixed-ID modes, examples, counts and permission safeguards\n- record.value-format: Exact format for field values when creating/updating records without typecasting\n\nAutomation:\n- automation.trigger: Trigger types and configuration (recordCreated, recordUpdated, recordMatchesConditions, formSubmitted, scheduledTime, buttonClick, webhook)\n- automation.send-email: SendEmail action configuration with system or custom SMTP\n- automation.api: Teable REST API reference for scripts (records, fields, filters)\n- automation.ai: Call AI from a script (prompt, attachments, structured output)\n\nConnected-app event triggers:\n- connector.event: connectorEvent trigger - start a workflow on an event of a connected app\n\nExternal Integrations (for automation scripts):\n- integration.slack: Slack API - send messages, notifications, interact with channels and users\n\nScrape:\n- scrape.guide: Find, price and run third-party data endpoints (social platforms, e-commerce, company and people data, search)\n\nApp Builder:\n- app.ai: How the app calls AI models through the Teable proxy (env vars, server-side usage, available model keys)\n\nReference:\n- reference.url: Teable resource URL patterns and ID prefixes — parse a pasted link into its resource type and IDs, or generate a link to a table/record/automation/app/dashboard",
-          "required": true
+          "description": "Documentation topic in format \"category.subtopic\":\n\nField Configuration:\n- field.basic: Basic fields (text, number, date, checkbox, user, attachment, rating)\n- field.select: Select fields (single/multiple select with choices)\n- field.link: Link fields (relationships between tables)\n- field.formula: Formula fields (computed values with expressions)\n- field.lookup: Lookup fields (display values from linked records, includes conditional lookup)\n- field.rollup: Rollup fields (aggregate values from linked records, includes conditional rollup)\n- field.ai: AI-enhanced fields (extraction, classification, etc.)\n- field.formatting: Number and datetime formatting options\n- field.show-as: Visual representation options (progress bars, rings, charts, clickable links)\n- field.colors: Available color options for fields\n\nView Configuration:\n- view.filter: Filter records by conditions\n- view.sort: Sort records by field values\n- view.group: Group records into collapsible sections\n- view.column: Configure visible columns and widths\n\nRecord Data:\n- record.bulk-update: update-records and delete-records condition vs fixed-ID modes, examples, counts and permission safeguards\n- record.value-format: Exact format for field values when creating/updating records without typecasting\n\nAutomation:\n- automation.trigger: Trigger types and configuration (recordCreated, recordUpdated, recordMatchesConditions, formSubmitted, scheduledTime, buttonClick, webhook)\n- automation.send-email: SendEmail action configuration with system or custom SMTP\n- automation.api: Teable REST API reference for scripts (records, fields, filters)\n- automation.ai: Call AI from a script (prompt, attachments, structured output)\n\nConnected-app event triggers:\n- connector.event: connectorEvent trigger - start a workflow on an event of a connected app\n\nExternal Integrations (for automation scripts):\n- integration.slack: Slack API - send messages, notifications, interact with channels and users\n\nScrape:\n- scrape.guide: Find, price and run third-party data endpoints (social platforms, e-commerce, company and people data, search)\n\nApp Builder:\n- app.ai: How the app calls AI models through the Teable proxy (env vars, server-side usage, available model keys)\n\nReference:\n- reference.url: Teable resource URL patterns and ID prefixes — parse a pasted link into its resource type and IDs, or generate a link to a table/record/automation/app/dashboard"
         },
         {
           "flags": "-b, --base-id <baseId>",
-          "description": "Target project ID (required, e.g. bseXXXX). Set default: `teable config base-id <id>`.",
-          "required": true
+          "description": "Target project ID for project-scoped topics"
         }
       ],
-      "help": "Usage: teable get-doc [options]\n\nGet comprehensive documentation for Teable features and configurations.\nUse this tool to understand configuration formats before creating or updating resources.\nFor updating all matching rows or choosing a record update mode, read \"record.bulk-update\".\nWorkflow:\n1. Identify the category needed (field, view, or record)\n2. Query the specific subtopic (e.g., \"field.formula\" or \"field.colors\")\n3. Use examples from documentation to construct correct configurations\n\nOptions:\n  --topic <topic>         Documentation topic in format \"category.subtopic\":\n                          \n                          Field Configuration:\n                          - field.basic: Basic fields (text, number, date, checkbox, user,\n                          attachment, rating)\n                          - field.select: Select fields (single/multiple select with choices)\n                          - field.link: Link fields (relationships between tables)\n                          - field.formula: Formula fields (computed values with expressions)\n                          - field.lookup: Lookup fields (display values from linked records,\n                          includes conditional lookup)\n                          - field.rollup: Rollup fields (aggregate values from linked records,\n                          includes conditional rollup)\n                          - field.ai: AI-enhanced fields (extraction, classification, etc.)\n                          - field.formatting: Number and datetime formatting options\n                          - field.show-as: Visual representation options (progress bars, rings,\n                          charts, clickable links)\n                          - field.colors: Available color options for fields\n                          \n                          View Configuration:\n                          - view.filter: Filter records by conditions\n                          - view.sort: Sort records by field values\n                          - view.group: Group records into collapsible sections\n                          - view.column: Configure visible columns and widths\n                          \n                          Record Data:\n                          - record.bulk-update: update-records and delete-records condition vs\n                          fixed-ID modes, examples, counts and permission safeguards\n                          - record.value-format: Exact format for field values when\n                          creating/updating records without typecasting\n                          \n                          Automation:\n                          - automation.trigger: Trigger types and configuration (recordCreated,\n                          recordUpdated, recordMatchesConditions, formSubmitted, scheduledTime,\n                          buttonClick, webhook)\n                          - automation.send-email: SendEmail action configuration with system or\n                          custom SMTP\n                          - automation.api: Teable REST API reference for scripts (records, fields,\n                          filters)\n                          - automation.ai: Call AI from a script (prompt, attachments, structured\n                          output)\n                          \n                          Connected-app event triggers:\n                          - connector.event: connectorEvent trigger - start a workflow on an event\n                          of a connected app\n                          \n                          External Integrations (for automation scripts):\n                          - integration.slack: Slack API - send messages, notifications, interact\n                          with channels and users\n                          \n                          Scrape:\n                          - scrape.guide: Find, price and run third-party data endpoints (social\n                          platforms, e-commerce, company and people data, search)\n                          \n                          App Builder:\n                          - app.ai: How the app calls AI models through the Teable proxy (env vars,\n                          server-side usage, available model keys)\n                          \n                          Reference:\n                          - reference.url: Teable resource URL patterns and ID prefixes — parse a\n                          pasted link into its resource type and IDs, or generate a link to a\n                          table/record/automation/app/dashboard\n  -b, --base-id <baseId>  Target project ID (required, e.g. bseXXXX). Set default: `teable config\n                          base-id <id>`.\n  --local                 Execute against the local cloned VCS PGlite database (.teable/vcs/pglite)\n                          instead of remote server\n  --token <token>         Personal access token; falls back to TEABLE_TOKEN env var\n  --endpoint <endpoint>   Teable API server base URL; falls back to TEABLE_ENDPOINT env var, then\n                          saved config\n  --pretty                Indent JSON for human readability (default: false)\n  -h, --help              display help for command\n"
+      "help": "Usage: teable get-doc [options] [topic]\n\nGet comprehensive documentation for Teable features and configurations.\nUse this tool to understand configuration formats before creating or updating resources.\nFor updating all matching rows or choosing a record update mode, read \"record.bulk-update\".\nWorkflow:\n1. Identify the category needed (field, view, or record)\n2. Query the specific subtopic (e.g., \"field.formula\" or \"field.colors\")\n3. Use examples from documentation to construct correct configurations\n\nArguments:\n  topic                   Documentation topic in format \"category.subtopic\":\n                          \n                          Field Configuration:\n                          - field.basic: Basic fields (text, number, date, checkbox, user,\n                          attachment, rating)\n                          - field.select: Select fields (single/multiple select with choices)\n                          - field.link: Link fields (relationships between tables)\n                          - field.formula: Formula fields (computed values with expressions)\n                          - field.lookup: Lookup fields (display values from linked records,\n                          includes conditional lookup)\n                          - field.rollup: Rollup fields (aggregate values from linked records,\n                          includes conditional rollup)\n                          - field.ai: AI-enhanced fields (extraction, classification, etc.)\n                          - field.formatting: Number and datetime formatting options\n                          - field.show-as: Visual representation options (progress bars, rings,\n                          charts, clickable links)\n                          - field.colors: Available color options for fields\n                          \n                          View Configuration:\n                          - view.filter: Filter records by conditions\n                          - view.sort: Sort records by field values\n                          - view.group: Group records into collapsible sections\n                          - view.column: Configure visible columns and widths\n                          \n                          Record Data:\n                          - record.bulk-update: update-records and delete-records condition vs\n                          fixed-ID modes, examples, counts and permission safeguards\n                          - record.value-format: Exact format for field values when\n                          creating/updating records without typecasting\n                          \n                          Automation:\n                          - automation.trigger: Trigger types and configuration (recordCreated,\n                          recordUpdated, recordMatchesConditions, formSubmitted, scheduledTime,\n                          buttonClick, webhook)\n                          - automation.send-email: SendEmail action configuration with system or\n                          custom SMTP\n                          - automation.api: Teable REST API reference for scripts (records, fields,\n                          filters)\n                          - automation.ai: Call AI from a script (prompt, attachments, structured\n                          output)\n                          \n                          Connected-app event triggers:\n                          - connector.event: connectorEvent trigger - start a workflow on an event\n                          of a connected app\n                          \n                          External Integrations (for automation scripts):\n                          - integration.slack: Slack API - send messages, notifications, interact\n                          with channels and users\n                          \n                          Scrape:\n                          - scrape.guide: Find, price and run third-party data endpoints (social\n                          platforms, e-commerce, company and people data, search)\n                          \n                          App Builder:\n                          - app.ai: How the app calls AI models through the Teable proxy (env vars,\n                          server-side usage, available model keys)\n                          \n                          Reference:\n                          - reference.url: Teable resource URL patterns and ID prefixes — parse a\n                          pasted link into its resource type and IDs, or generate a link to a\n                          table/record/automation/app/dashboard\n\nOptions:\n  --topic <topic>         Documentation topic in format \"category.subtopic\":\n                          \n                          Field Configuration:\n                          - field.basic: Basic fields (text, number, date, checkbox, user,\n                          attachment, rating)\n                          - field.select: Select fields (single/multiple select with choices)\n                          - field.link: Link fields (relationships between tables)\n                          - field.formula: Formula fields (computed values with expressions)\n                          - field.lookup: Lookup fields (display values from linked records,\n                          includes conditional lookup)\n                          - field.rollup: Rollup fields (aggregate values from linked records,\n                          includes conditional rollup)\n                          - field.ai: AI-enhanced fields (extraction, classification, etc.)\n                          - field.formatting: Number and datetime formatting options\n                          - field.show-as: Visual representation options (progress bars, rings,\n                          charts, clickable links)\n                          - field.colors: Available color options for fields\n                          \n                          View Configuration:\n                          - view.filter: Filter records by conditions\n                          - view.sort: Sort records by field values\n                          - view.group: Group records into collapsible sections\n                          - view.column: Configure visible columns and widths\n                          \n                          Record Data:\n                          - record.bulk-update: update-records and delete-records condition vs\n                          fixed-ID modes, examples, counts and permission safeguards\n                          - record.value-format: Exact format for field values when\n                          creating/updating records without typecasting\n                          \n                          Automation:\n                          - automation.trigger: Trigger types and configuration (recordCreated,\n                          recordUpdated, recordMatchesConditions, formSubmitted, scheduledTime,\n                          buttonClick, webhook)\n                          - automation.send-email: SendEmail action configuration with system or\n                          custom SMTP\n                          - automation.api: Teable REST API reference for scripts (records, fields,\n                          filters)\n                          - automation.ai: Call AI from a script (prompt, attachments, structured\n                          output)\n                          \n                          Connected-app event triggers:\n                          - connector.event: connectorEvent trigger - start a workflow on an event\n                          of a connected app\n                          \n                          External Integrations (for automation scripts):\n                          - integration.slack: Slack API - send messages, notifications, interact\n                          with channels and users\n                          \n                          Scrape:\n                          - scrape.guide: Find, price and run third-party data endpoints (social\n                          platforms, e-commerce, company and people data, search)\n                          \n                          App Builder:\n                          - app.ai: How the app calls AI models through the Teable proxy (env vars,\n                          server-side usage, available model keys)\n                          \n                          Reference:\n                          - reference.url: Teable resource URL patterns and ID prefixes — parse a\n                          pasted link into its resource type and IDs, or generate a link to a\n                          table/record/automation/app/dashboard\n  -b, --base-id <baseId>  Target project ID for project-scoped topics\n  --local                 Execute against the local cloned VCS PGlite database (.teable/vcs/pglite)\n                          instead of remote server\n  --token <token>         Personal access token; falls back to TEABLE_TOKEN env var\n  --endpoint <endpoint>   Teable API server base URL; falls back to TEABLE_ENDPOINT env var, then\n                          saved config\n  --pretty                Indent JSON for human readability (default: false)\n  -h, --help              display help for command\n"
     },
     {
       "name": "get-node-tree",
@@ -3710,7 +4479,7 @@
             },
             {
               "flags": "--integration-id <id>",
-              "description": "Connected Google Sheets integration id (auto-detected when omitted; token resolved server-side)"
+              "description": "Connected Google Sheets integration id (token resolved server-side). Auto-detected when omitted: with several connected accounts the first is used, so pass the one the spreadsheet was picked with"
             },
             {
               "flags": "--no-import-records",
@@ -3751,7 +4520,7 @@
               "description": "Target Teable space for a new project (required unless --base-id is set)"
             }
           ],
-          "help": "Usage: teable import google-sheet [options]\n\nImport a Google spreadsheet (each selected tab becomes a table) into Teable using the native\nimporter. Credential is automatic when Google Sheets is connected in the connectors menu — the\nconnected integration's token is resolved and refreshed server-side. Override with --integration-id\n<id> or --access-token <token>.\n\nThe integration carries only the drive.file scope: the server can read exactly the spreadsheets the\nuser picked in Teable’s \"Import from Google Sheets\" dialog. A 403/404 means the spreadsheet was\nnever picked — ask the user to pick it there once. Publicly shared spreadsheets (\"anyone with the\nlink\") need no credential at all.\n\nTypical flow:\n  1. teable import google-sheet --analyze --spreadsheet-id <id or URL>   # list the tabs\n  2. teable import google-sheet --base-id bseXXXX --spreadsheet-id <id>  # import into current\nproject\n  3. teable import google-sheet --space-id spcXXXX --spreadsheet-id <id> --base-name \"My Sheet\"\n\nThe import runs on the server as a background task, not in this command. If the command returns\n{\"status\":\"running\",\"taskId\":...} or is cut off, the import is still going: keep waiting with\n`teable import google-sheet --task-id <taskId>` — do not start it again.\n\nOptions:\n  --analyze                   List the tabs (worksheets) of the spreadsheet with grid sizes\n                              (default: false)\n  -s, --space-id <spaceId>    Target Teable space for a new project (required unless --base-id is\n                              set)\n  --spreadsheet-id <idOrUrl>  Google spreadsheet id, or the full docs.google.com/spreadsheets URL\n  --base-name <name>          Name for the new Teable project (required unless --base-id is set)\n  --base-id <baseId>          Import into this existing Teable project instead of creating one\n  --sheet-ids <ids>           Comma-separated numeric tab ids to import (from --analyze); omit to\n                              import all tabs\n  --access-token <token>      Google OAuth access token with the drive.file scope — overrides the\n                              connected integration\n  --integration-id <id>       Connected Google Sheets integration id (auto-detected when omitted;\n                              token resolved server-side)\n  --no-import-records         Import structure only, skip record data\n  --task-id <taskId>          Keep waiting for an import that is already running (the id printed as\n                              \"[import_task] <id>\" and in the \"still running\" result) instead of\n                              starting a new one\n  --wait <seconds>            Seconds to wait for the import before returning \"still running\" with\n                              its task id (default 240; the import keeps going on the server; 0\n                              returns right after it is started)\n  --force                     Import again even though the very same import finished moments ago\n                              (without it, repeating a just-finished import returns that result)\n                              (default: false)\n  --sync                      Import over one connection held open until the import is done, instead\n                              of running it as a background task. A command that times out or is cut\n                              off then loses track of the import, which may still finish on the\n                              server (default: false)\n  --token <token>             Personal access token; falls back to TEABLE_TOKEN env var\n  --endpoint <endpoint>       Teable API server base URL; falls back to TEABLE_ENDPOINT env var,\n                              then saved config\n  --pretty                    Indent JSON for human readability (default: false)\n  -h, --help                  display help for command\n"
+          "help": "Usage: teable import google-sheet [options]\n\nImport a Google spreadsheet (each selected tab becomes a table) into Teable using the native\nimporter. Credential is automatic when Google Sheets is connected in the connectors menu — the\nconnected integration's token is resolved and refreshed server-side. Override with --integration-id\n<id> or --access-token <token>.\n\nThe integration carries only the drive.file scope: the server can read exactly the spreadsheets the\nuser picked in Teable’s \"Import from Google Sheets\" dialog. A 403/404 means the spreadsheet was\nnever picked — ask the user to pick it there once. Publicly shared spreadsheets (\"anyone with the\nlink\") need no credential at all.\n\nTypical flow:\n  1. teable import google-sheet --analyze --spreadsheet-id <id or URL>   # list the tabs\n  2. teable import google-sheet --base-id bseXXXX --spreadsheet-id <id>  # import into current\nproject\n  3. teable import google-sheet --space-id spcXXXX --spreadsheet-id <id> --base-name \"My Sheet\"\n\nThe import runs on the server as a background task, not in this command. If the command returns\n{\"status\":\"running\",\"taskId\":...} or is cut off, the import is still going: keep waiting with\n`teable import google-sheet --task-id <taskId>` — do not start it again.\n\nOptions:\n  --analyze                   List the tabs (worksheets) of the spreadsheet with grid sizes\n                              (default: false)\n  -s, --space-id <spaceId>    Target Teable space for a new project (required unless --base-id is\n                              set)\n  --spreadsheet-id <idOrUrl>  Google spreadsheet id, or the full docs.google.com/spreadsheets URL\n  --base-name <name>          Name for the new Teable project (required unless --base-id is set)\n  --base-id <baseId>          Import into this existing Teable project instead of creating one\n  --sheet-ids <ids>           Comma-separated numeric tab ids to import (from --analyze); omit to\n                              import all tabs\n  --access-token <token>      Google OAuth access token with the drive.file scope — overrides the\n                              connected integration\n  --integration-id <id>       Connected Google Sheets integration id (token resolved server-side).\n                              Auto-detected when omitted: with several connected accounts the first\n                              is used, so pass the one the spreadsheet was picked with\n  --no-import-records         Import structure only, skip record data\n  --task-id <taskId>          Keep waiting for an import that is already running (the id printed as\n                              \"[import_task] <id>\" and in the \"still running\" result) instead of\n                              starting a new one\n  --wait <seconds>            Seconds to wait for the import before returning \"still running\" with\n                              its task id (default 240; the import keeps going on the server; 0\n                              returns right after it is started)\n  --force                     Import again even though the very same import finished moments ago\n                              (without it, repeating a just-finished import returns that result)\n                              (default: false)\n  --sync                      Import over one connection held open until the import is done, instead\n                              of running it as a background task. A command that times out or is cut\n                              off then loses track of the import, which may still finish on the\n                              server (default: false)\n  --token <token>             Personal access token; falls back to TEABLE_TOKEN env var\n  --endpoint <endpoint>       Teable API server base URL; falls back to TEABLE_ENDPOINT env var,\n                              then saved config\n  --pretty                    Indent JSON for human readability (default: false)\n  -h, --help                  display help for command\n"
         },
         {
           "name": "status",
