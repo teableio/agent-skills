@@ -64,6 +64,7 @@ Formatting controls display without changing stored values. Available for number
 ### Date Format Presets
 - `M/D/YYYY` - US
 - `D/M/YYYY` - European
+- `DD/MM/YYYY` - DDMMYYYY
 - `YYYY/MM/DD` - Asian
 - `YYYY-MM-DD` - ISO
 - `YYYY-MM` - YM
@@ -74,7 +75,7 @@ Formatting controls display without changing stored values. Available for number
 
 Custom formats also supported using YYYY, MM, DD tokens.
 
-The field editor offers Local, Friendly, US, European, Asian, ISO, year/month, month/day, year, month, and day presets. Local and ISO remain separate choices even when their format strings match. Only the format string is saved, not the preset label; reopening the editor selects the first matching preset (Local when equivalent). Non-preset strings display as Custom.
+The field editor offers Local, Friendly, US, European, DD/MM/YYYY, Asian, ISO, year/month, month/day, year, month, and day presets. Local and matching presets (such as ISO or DD/MM/YYYY) remain separate choices even when their format strings match. Only the format string is saved, not the preset label; reopening the editor selects the first matching preset (Local when equivalent). Non-preset strings display as Custom.
 
 ### Time Formats
 - `HH:mm` - Hour24

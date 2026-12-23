@@ -2,11 +2,11 @@
 name: teable-assistant-ops
 description: >-
   Operate Teable projects — tables, fields, views, records, SQL queries, automations,
-  headless routines, apps, image generation, and web scraping — through the `teable` CLI.
+  headless routines, apps, domain models, image generation, payments, and web scraping — through the `teable` CLI.
   Requires an environment that can run shell commands. Trigger when user mentions Cuppy, Teable, teable CLI, or
   Teable-style IDs (bseXXX, tblXXX, fldXXX, recXXX, viwXXX), or wants to manage
   tables/fields/records, build dashboards/apps, generate images or charts, create automations,
-  import/export data, trigger AI fill, or scrape websites (LinkedIn, Amazon, YouTube,
+  import/export data, provision domain models, manage app payments, trigger AI fill, or scrape websites (LinkedIn, Amazon, YouTube,
   etc.) — even if they don't explicitly say "Teable" but are clearly working with a
   Teable project (called base in the API).
 ---
@@ -39,6 +39,7 @@ A **Project** (项目 in Chinese) is called `base` in the API, with IDs starting
 | Saved Queries | Discover shared metrics, run fixed revisions, save privately and share Project queries | `query library *` | [query-library-guide.md](guides/query-library-guide.md) |
 | Local Database | Clone/edit data, merge conflicts, compare history and preview remote rollback | `db *`, supported commands with `--local` | [db-guide.md](guides/db-guide.md) |
 | Data PR Promotion | Validate Builder working copies, export selected row changes and reconcile applied receipts | `db diff`, `db pull` with promotion options | [data-promotion-guide.md](guides/data-promotion-guide.md) |
+| Domain Development | Compile, provision, verify, and generate code from Effect Domain models | `domain check/plan/apply/sync/verify`, `domain introspect/pull/call` | [domain-guide.md](guides/domain-guide.md) |
 | Tables | Create/modify table structure | `table create/update/delete` | [cli-reference.md § Field Type Aliases](guides/cli-reference.md#field-type-aliases) |
 | Fields | Add/change columns, computed fields, and per-row AI | `field create/update/delete`, `field ai-docs/ai-fill/ai-status` | [field.simple.md](api-reference/field.simple.md), [AI field guide](guides/ai-field-guide.md) |
 | Records | Write row data, attachments, reordering | `record create/update/delete` | [cli-reference.md § Record Operations](guides/cli-reference.md#record-operations) |
@@ -50,7 +51,7 @@ A **Project** (项目 in Chinese) is called `base` in the API, with IDs starting
 | Automation | Event-driven workflows (trigger + script) | `automation *` | [automation-guide.md](guides/automation-guide.md) |
 | Routines | Headless agent tasks triggered by schedules or connected-app events | `routine *` | [routine-guide.md](guides/routine-guide.md) |
 | App Builder | Live dashboards, custom web UIs | `app create/update/list/get-code`, `app publish/status/unpublish`, `app login-config / ai-enable` | [app-builder-guide.md](guides/app-builder-guide.md) |
-| Local Apps | Edit app code externally, refresh schema, test login, sync and restore versions | `app init/clone/pull/push/schema/signin/versions/rollback` | [app-development-guide.md](guides/app-development-guide.md); the `teable-app-builder` skill, when installed, has the full local workflow |
+| Local Apps | Edit app code externally, refresh schema, test login, sync, manage payments, and restore versions | `app init/clone/pull/push/schema/signin/versions/rollback`, `app stripe-*`, `app version-usage/prune-versions` | [app-development-guide.md](guides/app-development-guide.md); the `teable-app-builder` skill, when installed, has the full local workflow |
 | Templates | Reuse workflows, prepare safe template projects and review setup health | `template search/install/status/extract/check/submit/guide/guide-save` | [template-guide.md](guides/template-guide.md) |
 | Operation Previews | Assess supported write effects before execution | `operation capabilities/preview` | [operation-guide.md](guides/operation-guide.md) |
 | Authority | Per-table/row/field permissions for collaborators | `authority get/export/diff/apply`, `authority enable/disable`, `authority role-*` | [authority-guide.md](guides/authority-guide.md) |
@@ -120,6 +121,7 @@ For complete syntax, value formats, and all command options, read [cli-reference
 - **App AI**: when an app needs to call AI server-side → `app ai-enable` (injects the proxy env vars), then `app ai-docs` for usage + model keys. See [app-builder-guide.md § AI in apps](guides/app-builder-guide.md#ai-in-apps).
 - **App login**: to require end-user auth for a generated app → `app login-config`. See [app-builder-guide.md § App login](guides/app-builder-guide.md#app-login--authentication).
 - **App publish**: apps run in preview until `app publish`; prefer `--wait` for a final result, otherwise poll `app status` if it returns `deploying`. See [app-builder-guide.md § Publishing](guides/app-builder-guide.md#publishing).
+- **Domain models**: for an Effect Domain source of truth, use the staged workflow in [domain-guide.md](guides/domain-guide.md); do not manually recreate its generated bindings or target bridge.
 - **Automation AI**: scripts call AI via `POST /api/automation/runtime/ai` (attachments + structured output) — read `get-doc --topic automation.ai` first. See [automation-guide.md § Script Rules](guides/automation-guide.md#script-rules).
 - **Headless agent work**: use a routine when a self-contained prompt should run on an RRULE or a connected-app event; validate and preview before activation. See [routine-guide.md](guides/routine-guide.md).
 - **Airtable migration**: to import a whole Airtable base (tables/links/views/records) → `import airtable`, not `import file`. See [data-import-guide.md § Import from Airtable](guides/data-import-guide.md#import-from-airtable).
@@ -171,3 +173,4 @@ Files in `api-reference/`, named `{category}.{subtopic}.md` — read when you ne
 **Scraping**: `scrape.guide.md` (endpoint discovery; do not use legacy dataset payloads)
 **Reference**: `reference.url.md` (parse/build Teable resource URLs; published-app URL caveats)
 **Dynamic** (use `get-doc`): `field.ai`, `app.ai`, `automation.ai`
+**Domain**: [domain-guide.md](guides/domain-guide.md) for the command workflow and generated artifacts.
