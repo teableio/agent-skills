@@ -136,6 +136,7 @@ and the repository tooling stays out of what plugin directories scan.
 ```
 .claude-plugin/marketplace.json     Claude Code marketplace, pointing at plugins/teable
 .agents/plugins/marketplace.json    Codex marketplace, pointing at plugins/teable
+assets/logo.png                     Copy of the plugin logo; published listings link to this URL, keep it
 plugins/teable/                     The plugin (what the Claude plugin directory receives)
   .claude-plugin/plugin.json        Claude plugin manifest
   .codex-plugin/plugin.json         Codex / OpenAI manifest, with listing and review metadata
