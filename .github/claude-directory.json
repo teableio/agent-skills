@@ -9,13 +9,13 @@
   "edits": [
     {
       "file": "skills/teable-assistant-ops/SKILL.md",
-      "find": "  headless routines, apps, image generation, and web scraping — through the `teable` CLI.\n",
-      "replace": "  headless routines, and apps — through the `teable` CLI.\n"
+      "find": "  apps, image generation, and web scraping — through the `teable` CLI.",
+      "replace": "  and apps — through the `teable` CLI."
     },
     {
       "file": "skills/teable-assistant-ops/SKILL.md",
-      "find": "build dashboards/apps, generate images or charts, create automations,\n  import/export data, trigger AI fill, or scrape websites (LinkedIn, Amazon, YouTube,\n  etc.) — even if",
-      "replace": "build dashboards/apps or charts, create automations,\n  import/export data, or trigger AI fill — even if"
+      "find": "build dashboards/apps, generate images or charts, create automations,\n  import/export data, trigger AI fill, or scrape websites (LinkedIn, Amazon, YouTube, etc.) while",
+      "replace": "build dashboards/apps or charts, create automations,\n  import/export data, or trigger AI fill while"
     },
     {
       "file": "skills/teable-assistant-ops/SKILL.md",
